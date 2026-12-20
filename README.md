@@ -6,6 +6,6 @@ MultiACE écran Snapmaker U1 non officiel.
 
 ## Téléchargement
 
-La version **v1.7 pour Windows** est disponible dans les [Releases](https://github.com/fustvmax-png/multiace-ecran-u1/releases/tag/v1.7), avec l’archive ZIP et une vidéo de démonstration.
+La version **v1.8 pour Windows** est disponible dans les [Releases](https://github.com/fustvmax-png/multiace-ecran-u1/releases/tag/v1.8), avec l’archive ZIP et une vidéo de démonstration.
 
 > Projet non officiel, sans affiliation avec Snapmaker.
