@@ -18,7 +18,7 @@ MultiACE Screen for Snapmaker U1 lets you choose which ACE to show on the screen
 ## What's new in v1.28: drying while printing, small MultiACE key on the print page, screen update
 
 - **Drying while printing**: drying can continue during a print.
-- **small MultiACE key on the print page, screen update**: added a small MultiACE key on the print page.
+- **small MultiACE key on the print page**: added a small MultiACE key on the print page.
 - **Languages**: interface in several languages; **preflight**: check before printing; **queue**: print queue; **Plus**: Plus features; **Spools**: spool management; **Config**: settings; **filament grid**: filaments shown as a grid; **mounted photos**.
 - **MultiACE key** on the first home screen, aligned with the other keys.
 - **Green frame** around the active ACE (printing or drying).
