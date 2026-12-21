@@ -4,6 +4,9 @@
 
 > **Projet non officiel**, sans affiliation avec Snapmaker.
 
+> [!WARNING]
+> **Avertissement : logiciel communautaire fourni tel quel, sans garantie. Il modifie l'affichage de l'écran de l'imprimante. Le retour à l'origine est possible à tout moment avec l'outil de restauration inclus.**
+
 MultiACE écran Snapmaker U1 permet de choisir l'ACE à afficher à l'écran. Dans la **v1.26**, la bobine chargée affiche son **type**, sa **couleur**, sa **marque** et son **emplacement**.
 
 ![MultiACE écran U1 — démonstration](docs/MultiACE-ecran-U1-v1.26-apercu.png)
