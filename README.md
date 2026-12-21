@@ -2,50 +2,42 @@
 
 > **Projet non officiel**, sans affiliation avec Snapmaker.
 
-MultiACE écran Snapmaker U1 permet de choisir l'ACE à afficher à l'écran. Dans la **v1.25**, la bobine chargée affiche son **type**, sa **couleur**, sa **marque** et son **emplacement**.
+MultiACE écran Snapmaker U1 permet de choisir l'ACE à afficher à l'écran. Dans la **v1.26**, la bobine chargée affiche son **type**, sa **couleur**, sa **marque** et son **emplacement**.
 
-![MultiACE écran U1 — démonstration](docs/MultiACE-ecran-U1-v1.25-apercu.png)
+![MultiACE écran U1 — démonstration](docs/MultiACE-ecran-U1-v1.26-apercu.png)
 
-## Nouveautés de la v1.25 : langues, préflight, file, Plus, Spools, Config, grille filaments, photos montées
+## Nouveautés de la v1.26 : séchage pendant impression, petite touche MultiACE page impression
 
-- **Langues** : interface en plusieurs langues ; **préflight** : vérification avant impression ; **file** : file d'impression ; **Plus** : fonctions Plus ; **Spools** : gestion des bobines ; **Config** : configuration ; **grille filaments** : filaments en grille ; **photos montées** : aperçu v1.25 ci-dessus. **Touche MultiACE sur le premier écran d'accueil uniquement** : elle disparaît sur les autres écrans et revient à l'accueil.
-- **Touche alignée** à l'écran.
-- **Cadre vert** sur le **slot**
-- (emplacement) sélectionné.
-- Fonctionne aussi avec **1 seul ACE**.
-- Indications à la **première utilisation**.
-- **Pas de mise à jour automatique** : les mises à jour se font manuellement (voir « Mise à jour » ci-dessous).
+- **Séchage pendant impression** : le séchage peut se poursuivre pendant l'impression.
+- **Petite touche MultiACE sur la page d'impression** : ajout d'une petite touche MultiACE sur la page d'impression.
+- **Langues** : interface en plusieurs langues ; **préflight** : vérification avant impression ; **file** : file d'impression ; **Plus** : fonctions Plus ; **Spools** : gestion des bobines ; **Config** : configuration ; **grille filaments** : filaments en grille ; **photos montées**.
+- **Touche MultiACE** sur le premier écran d'accueil, alignée avec les autres touches.
+- **Cadre vert** sur l'ACE actif (impression ou séchage).
+- **Fonctionne avec 1 seul ACE** : affichage et séchage adaptés.
+- **Indications de séchage** : durée et température avant et pendant le séchage.
+- **Séchage et impression en parallèle** : séchez sur les ACE libres pendant une impression, et inversez quand vous voulez.
+- **Contrôle de la buse et du plateau** pendant le séchage, et bouton **« Arrêter le séchage »**.
+- **Aucune mise à jour automatique** : pas de risque de perdre l'affichage MultiACE à la prochaine mise à jour Snapmaker.
 
 ## Prérequis
 
-Avant de commencer, préparez :
-
-- un **PC sous Windows** ;
-- l'**adresse IP** qui sera demandée par l'installateur : notez-la avant de lancer l'installation ;
-- l'**équipement MultiACE déjà installé** et un **ACE chargé avec des bobines** (marque, type, couleur et emplacement renseignés pour chaque bobine) ;
-- un **dossier où vous avez le droit d'écrire** : par exemple **Bureau**, **Documents**, **Téléchargements** ou un dossier que vous créez vous-même.
-
-> Ne lancez **pas** l'installation depuis un dossier système comme `C:\Windows` ou `C:\Program Files`, où Windows peut refuser d'écrire les fichiers.
+- Imprimante **Snapmaker U1** avec un ou plusieurs modules **ACE**.
+- Ordinateur sous **Windows**.
+- Ordinateur et imprimante sur le **même réseau local**.
 
 ## Installation
 
-1. Téléchargez **`MultiACE-ecran-U1-Windows-v1.25.zip`** depuis la dernière release, sur la droite de cette page (rubrique **Releases**).
-2. Décompressez le ZIP dans un dossier où vous avez le droit d'écrire (par exemple le **Bureau**).
-3. Dans le dossier décompressé, lancez **`INSTALLER.bat`**.
-4. Quand l'adresse IP est demandée, saisissez-la et validez. Si vous ne savez pas quoi mettre, appuyez simplement sur **Entrée**.
-5. Lancez ensuite **`LANCER.bat`**.
-6. À la première utilisation, suivez les indications affichées à l'écran.
-7. Utilisez le bouton **MultiACE** à l'écran pour choisir l'ACE à afficher.
-8. Pour arrêter, fermez la fenêtre **MultiACE** ou utilisez **`ARRETER.bat`**.
+1. Téléchargez et décompressez **MultiACE-ecran-U1-Windows-v1.26.zip** depuis les [Releases](../../releases).
+2. Lancez **1-Installer-MultiACE.bat**.
+3. Saisissez l'**adresse IP de votre U1**.
+4. L'installation se fait **automatiquement** sur l'imprimante, puis l'écran redémarre.
+5. **Validez** dans la fenêtre de l'application : l'affichage MultiACE est en place.
 
-## Mise à jour
+## Mise à jour et retour à l'origine
 
-Il n'y a **pas de mise à jour automatique**. Pour passer à une nouvelle version :
-
-1. Téléchargez le nouveau ZIP depuis la dernière release (rubrique **Releases**, sur la droite de cette page).
-2. Décompressez-le dans un dossier où vous avez le droit d'écrire, comme pour l'installation.
-3. Relancez **`INSTALLER.bat`**, puis **`LANCER.bat`**, comme ci-dessus.
+- Pour mettre à jour, relancez simplement **1-Installer-MultiACE.bat** avec la nouvelle version.
+- Pour revenir à l'affichage d'origine, lancez **2-Restaurer-origine.bat**.
 
 ## Avertissement
 
-Projet non officiel, sans affiliation avec Snapmaker. À utiliser à vos risques et périls.
+Logiciel communautaire fourni **tel quel, sans garantie**. Il modifie l'affichage de l'écran de l'imprimante. Le retour à l'origine est possible à tout moment avec l'outil de restauration inclus.
