@@ -2,58 +2,85 @@
 
 [Français](README.md) | **English**
 
-> **Unofficial, independent project**, not affiliated with Snapmaker. It is not part of **decay71**'s **multiACE** project.<br><br>⚠️ **New in v1.35: new “Appearance” section in “More”, with a choice of styles and colours.**
+> **Unofficial, independent project**, not affiliated with Snapmaker. It is not part of **decay71**'s **multiACE** project.<br><br>⚠️ **New in v1.36: Dutch language added to the screen app.**
 
 > [!WARNING]
 > **Warning: community software provided as-is, without warranty. It modifies the printer screen display. Restoring the original is possible at any time with the included restore tool.** **It does not modify the firmware.**
 
-MultiACE Screen for Snapmaker U1 lets you choose which ACE to show on the screen. In **v1.35**, the loaded spool shows its **type**, **color**, **brand** and **slot**.
+MultiACE Screen for Snapmaker U1 lets you choose which ACE to show on the screen. In **v1.36**, the loaded spool shows its **type**, **color**, **brand** and **slot**.
 
 ![MultiACE Screen for Snapmaker U1 — demo](docs/MultiACE-ecran-U1-v1.26-apercu.png)
 
 **Full v1.26 demo video:**
 
-[![Watch the full MultiACE Screen for Snapmaker U1 v1.26 demo video](docs/MultiACE-ecran-U1-v1.26-apercu.png)](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v1.35/MultiACE-ecran-U1-video-complete-v1.26.mp4)
+[![Watch the full MultiACE Screen for Snapmaker U1 v1.26 demo video](docs/MultiACE-ecran-U1-v1.26-apercu.png)](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v1.36/MultiACE-ecran-U1-video-complete-v1.26.mp4)
 
-▶️ [Watch / download the full v1.26 video](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v1.35/MultiACE-ecran-U1-video-complete-v1.26.mp4)
+**[▶ Watch the full video](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v1.36/MultiACE-ecran-U1-video-complete-v1.26.mp4)**
 
-## What's new in v1.35: “More” → “Appearance”, styles and colours
+**Short demo:**
 
-- **Appearance in “More”**: new “Appearance” section in the “More” menu, with a choice of styles and colours.
+**[▶ Watch the short demo](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v1.36/MultiACE-ecran-U1-demo.mp4)**
 
-- **“Update completed” message**: a message confirms the update is finished.
-- **Automatic closing**: the screen closes automatically once the update is complete.
-- **MultiACE button returns**: the MultiACE button comes back, without restarting the printer.
-- **Stuck “Updating” screen fixed**: the “Updating” screen no longer stays stuck after an update.
-- **Reduced Snapmaker heads under ACE Multi Head**: reduced display of the Snapmaker heads under ACE Multi Head.
-- **Preflight origin**: origin handling in the preflight.
-- **Loaded spool**: shows type, color, brand and slot.
-- **Restore**: tool to return to the original display included.
-- **Preflight**: view combining the Snapmaker heads and the ACE units.
-- **ACE Multi Head**: view combining the Snapmaker heads and the ACE units.
-- **ACE selection**: choose which ACE to show on the screen.
-- **Settings panel**: settings accessible from the screen.
-- **Update check**: checks whether a new version is available.
-- **English version**: interface and documentation in English.
+## Download v1.36
 
-## Download
+**[⬇ Download MultiACE Screen U1 v1.36 (Windows ZIP)](https://github.com/fustvmax-png/multiace-ecran-u1/releases/latest)**
 
-Download **`MultiACE-screen-U1-Windows-v1.35-EN.zip`** from the [Releases](https://github.com/fustvmax-png/multiace-ecran-u1/releases/latest) page, extract it, then run **`MultiACE-screen-U1-EN.exe`**.
+1. Download `MultiACE-screen-U1-Windows-v1.36-EN.zip` from the **Assets** of the latest release.
+2. Unzip it on your Windows PC.
+3. Run `MultiACE-screen-U1.exe`.
 
-## Installation
+## What's new in v1.36
 
-1. Extract the downloaded ZIP.
-2. Run **`MultiACE-screen-U1-EN.exe`**.
-3. Follow the on-screen instructions.
+- **Dutch language added to the screen app.**
+- **New “Appearance” section in “More”, with a choice of styles and colours.**
+- **Several interface styles and colours to choose from.**
+- **Fully customisable wallpaper with your own image.**
+- **Choice of background type: blurred, sharp, black, white, or custom image.**
+- **Automatic update included.**
+- **English version available: `MultiACE-screen-U1-Windows-v1.36-EN.zip`.**
+- **The loaded spool shows its type, color, brand and slot.**
+- **Automatic printer IP detection and automatic connection at startup.**
+- **Restore the original screen from the app.**
+- **Automatic MultiACE Screen uninstall.**
 
-## Restore
+## Install from the ZIP
 
-The included restore tool lets you return to the original display at any time.
+1. Download `MultiACE-screen-U1-Windows-v1.36-EN.zip` from the [Releases](https://github.com/fustvmax-png/multiace-ecran-u1/releases).
+2. Unzip it on your PC.
+3. Run `MultiACE-screen-U1.exe`.
+4. Follow the wizard: it installs the service on the printer, then launches the screen menu.
 
-## Licence
+The ZIP contains:
 
-See the [LICENSE](LICENSE) file.
+- `MultiACE-screen-U1.exe`: Windows app (all-in-one).
+- `MultiACE-ecran-U1-video-complete-v1.26.mp4`: full demo video.
+- `MultiACE-ecran-U1-demo.mp4`: short demo.
 
-## Acknowledgements
+## Features
 
-Many thanks to **decay71** for the **multiACE** project, for its installation and for the enormous amount of work behind it.
+- **Simple installation from Windows.**
+- **Automatic printer detection.**
+- **Multi-ACE screen menu.**
+- **Restore the original screen.**
+- **Automatic uninstall.**
+- **Several interface styles and colours to choose from.**
+- **Fully customisable wallpaper with your own image.**
+- **Choice of background type: blurred, sharp, black, white, or custom image.**
+- **Automatic update included.**
+- **English version available.**
+- **Dutch language available in the screen app.**
+- **French version also available: `MultiACE-ecran-U1-Windows-v1.36.zip`.**
+
+## Requirements
+
+- **A Windows PC.**
+- **A Snapmaker U1 printer on the same Wi-Fi network.**
+- **decay71's multiACE installed on the printer.**
+
+## Warning
+
+This project is **unofficial community software**. It modifies the printer screen display. Restoring the original is possible at any time with the included restore tool. **It does not modify the firmware.**
+
+## License
+
+MIT — see [LICENSE](LICENSE).
