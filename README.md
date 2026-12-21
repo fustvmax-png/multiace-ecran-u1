@@ -7,61 +7,44 @@
 > [!WARNING]
 > **Avertissement : logiciel communautaire fourni tel quel, sans garantie. Il modifie l'affichage de l'écran de l'imprimante. Le retour à l'origine est possible à tout moment avec l'outil de restauration inclus.** **Ça ne modifie pas le firmware.**
 
-MultiACE écran Snapmaker U1 permet de choisir l'ACE à afficher à l'écran. Dans la **v1.31**, la bobine chargée affiche son **type**, sa **couleur**, sa **marque** et son **emplacement**.
+MultiACE écran Snapmaker U1 permet de choisir l'ACE à afficher à l'écran. Dans la **v1.32**, la bobine chargée affiche son **type**, sa **couleur**, sa **marque** et son **emplacement**.
 
 ![MultiACE écran U1 — démonstration](docs/MultiACE-ecran-U1-v1.26-apercu.png)
 
 **Vidéo complète de démonstration v1.26 :**
 
-[Vidéo complète v1.26](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v1.31/MultiACE-ecran-U1-video-complete-v1.26.mp4)
+[![Regarder la vidéo complète de démonstration MultiACE écran U1 v1.26](docs/MultiACE-ecran-U1-v1.26-apercu.png)](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v1.32/MultiACE-ecran-U1-video-complete-v1.26.mp4)
 
-## Nouveautés de la v1.31 : écran qui reste ouvert après mise à jour, touche de retour sans redémarrer
+▶️ [Regarder / télécharger la vidéo complète v1.26](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v1.32/MultiACE-ecran-U1-video-complete-v1.26.mp4)
 
-- **Écran qui reste ouvert après mise à jour** : après une mise à jour depuis l'écran, l'écran reste ouvert.
-- **Touche qui revient après Retour** : la touche MultiACE revient après **Retour**, sans redémarrer l'imprimante.
-- **Détection de la langue améliorée** : la langue de l'écran est mieux détectée.
-- **Anglais par défaut** : si la langue n'est pas détectée, l'affichage passe en anglais par défaut.
-- **Choix de langue mémorisé** : dans **Plus → Langue**, votre choix de langue est mémorisé.
-- **Réactivation sans redémarrer** : après une mise à jour depuis l'écran, MultiACE peut être réactivé sans redémarrer l'imprimante.
-- **Installateur EN complet** : l'installateur anglais est désormais complet (voir le ZIP EN dans les Releases).
-- **Clé SSH changée gérée** : l'installateur gère le cas d'une clé SSH de l'imprimante qui a changé.
-- **SSH à activer avant** : activez SSH dans le firmware **paxx12** avant de lancer l'installation.
-- **Mot de passe invisible : c'est normal** : quand vous saisissez le mot de passe SSH, rien ne s'affiche à l'écran, c'est normal, continuez et validez.
-- **Séchage pendant impression** : le séchage peut se poursuivre pendant l'impression.
-- **Petite touche MultiACE sur la page d'impression** : ajout d'une petite touche MultiACE sur la page d'impression.
-- **Langues** : interface en plusieurs langues : **Préflight** : vérification avant impression : **File** : file d'impression : **Plus** : fonctions Plus : **Spools** : gestion des bobines : **Config** : configuration : **grille filaments** : filaments en grille : **photos montées**.
-- **Touche MultiACE** sur le premier écran d'accueil, alignée avec les autres touches.
-- **"Cadre vert"** sur l'ACE actif (impression ou séchage).
-- **Fonctionne avec 1 seul ACE** : affichage et séchage adaptés.
-- **Indications de séchage** : durée et température avant et pendant le séchage.
-- **Séchage et impression en parallèle** : séchez sur les ACE libres pendant une impression, et inversez quand vous voulez.
-- **Contrôle de la buse et du plateau** pendant le séchage, et bouton **« Arrêter le séchage »**.
-- **Aucune mise à jour automatique** : pas de risque de perdre l'affichage MultiACE à la prochaine mise à jour Snapmaker.
+## Nouveautés v1.32 : têtes Snapmaker réduites sous ACE Multi Head, origine préflight
 
-## Prérequis
+- **Têtes Snapmaker réduites sous ACE Multi Head** : affichage réduit des têtes Snapmaker sous ACE Multi Head.
+- **Origine préflight** : gestion de l'origine dans le préflight.
+- **Mise à jour depuis l'écran** : écran qui reste ouvert, touche MultiACE qui revient après Retour, sans redémarrer l'imprimante.
+- **Bobine chargée** : affichage du type, de la couleur, de la marque et de l'emplacement.
+- **Restauration** : outil de retour à l'origine inclus.
+- **Préflight** : vue qui réunit les têtes Snapmaker et les ACE.
+- **ACE Multi Head** : vue qui réunit les têtes Snapmaker et les ACE.
+- **Vue ACE** : choix de l'ACE à afficher à l'écran.
+- **Panneau de configuration** : réglages accessibles depuis l'écran.
+- **Vérification des mises à jour** : contrôle de la disponibilité d'une nouvelle version.
+- **Version anglaise** : interface et documentation en anglais.
 
-- Imprimante **Snapmaker U1** avec un ou plusieurs modules **ACE**.
-- Ordinateur sous **Windows**.
-- Ordinateur et imprimante sur le **même réseau local**.
-- **SSH activé dans le firmware paxx12 avant l'installation.**
+## Téléchargement
+
+Téléchargez **`MultiACE-ecran-U1-Windows-v1.32.zip`** depuis la page [Releases](https://github.com/fustvmax-png/multiace-ecran-u1/releases/latest), décompressez-le, puis lancez **`MultiACE-ecran-U1.exe`**.
 
 ## Installation
 
-1. Activez **SSH** dans le firmware **paxx12** de l'imprimante, avant de lancer l'installation.
-2. Téléchargez et décompressez **MultiACE-ecran-U1-Windows-v1.31.zip** depuis les [Releases](../../releases).
-3. Lancez **1-Installer-MultiACE.bat**.
-4. Saisissez l'**adresse IP** de votre U1.
-5. Si un mot de passe SSH est demandé, saisissez-le : **rien ne s'affiche pendant la saisie, c'est normal**. Si la clé SSH de l'imprimante a changé, l'installateur gère ce cas.
-6. L'installation se fait **automatiquement** sur l'imprimante, puis l'écran redémarre.
-7. **Validez** dans la fenêtre de l'application : l'affichage MultiACE est en place.
+1. Décompressez le ZIP téléchargé.
+2. Lancez **`MultiACE-ecran-U1.exe`**.
+3. Suivez les instructions affichées à l'écran.
 
-## Mise à jour et retour à l'origine
+## Restauration
 
-- Pour mettre à jour, relancez simplement **1-Installer-MultiACE.bat** avec la nouvelle version.
-- Après une mise à jour depuis l'écran, l'écran reste ouvert : appuyez sur **Retour**, la touche MultiACE revient **sans redémarrer l'imprimante**.
-- Pour changer de langue, allez dans **Plus → Langue** : votre choix est mémorisé.
-- Pour revenir à l'affichage d'origine, lancez **2-Restaurer-origine.bat**.
+L'outil de restauration inclus permet de revenir à l'affichage d'origine à tout moment.
 
-## Avertissement
+## Licence
 
-Logiciel communautaire fourni **tel quel, sans garantie**. Il modifie l'affichage de l'écran de l'imprimante. Le retour à l'origine est possible à tout moment avec l'outil de restauration inclus.
+Voir le fichier [LICENSE](LICENSE).
