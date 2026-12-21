@@ -2,26 +2,27 @@
 
 [Français](README.md) | **English**
 
-> **Unofficial project**, not affiliated with Snapmaker.<br><br>⚠️ **New in v1.33: the stuck “Updating” screen is fixed, it closes automatically and the MultiACE button comes back, without restarting the printer.**
+> **Unofficial project**, not affiliated with Snapmaker.<br><br>⚠️ **New in v1.34: “Update completed” message, automatic closing of the screen and the MultiACE button comes back, without restarting the printer.**
 
 > [!WARNING]
 > **Warning: community software provided as-is, without warranty. It modifies the printer screen display. Restoring the original is possible at any time with the included restore tool.** **It does not modify the firmware.**
 
-MultiACE Screen for Snapmaker U1 lets you choose which ACE to show on the screen. In **v1.33**, the loaded spool shows its **type**, **color**, **brand** and **slot**.
+MultiACE Screen for Snapmaker U1 lets you choose which ACE to show on the screen. In **v1.34**, the loaded spool shows its **type**, **color**, **brand** and **slot**.
 
 ![MultiACE Screen for Snapmaker U1 — demo](docs/MultiACE-ecran-U1-v1.26-apercu.png)
 
 **Full v1.26 demo video:**
 
-[![Watch the full MultiACE Screen for Snapmaker U1 v1.26 demo video](docs/MultiACE-ecran-U1-v1.26-apercu.png)](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v1.33/MultiACE-ecran-U1-video-complete-v1.26.mp4)
+[![Watch the full MultiACE Screen for Snapmaker U1 v1.26 demo video](docs/MultiACE-ecran-U1-v1.26-apercu.png)](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v1.34/MultiACE-ecran-U1-video-complete-v1.26.mp4)
 
-▶️ [Watch / download the full v1.26 video](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v1.33/MultiACE-ecran-U1-video-complete-v1.26.mp4)
+▶️ [Watch / download the full v1.26 video](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v1.34/MultiACE-ecran-U1-video-complete-v1.26.mp4)
 
-## What's new in v1.33: stuck “Updating” screen fixed, automatic closing, MultiACE button returns
+## What's new in v1.34: “Update completed” message, automatic closing, MultiACE button returns
 
-- **Stuck “Updating” screen fixed**: the “Updating” screen no longer stays stuck after an update.
+- **“Update completed” message**: a message confirms the update is finished.
 - **Automatic closing**: the screen closes automatically once the update is complete.
 - **MultiACE button returns**: the MultiACE button comes back, without restarting the printer.
+- **Stuck “Updating” screen fixed**: the “Updating” screen no longer stays stuck after an update.
 - **Reduced Snapmaker heads under ACE Multi Head**: reduced display of the Snapmaker heads under ACE Multi Head.
 - **Preflight origin**: origin handling in the preflight.
 - **Loaded spool**: shows type, color, brand and slot.
@@ -35,7 +36,7 @@ MultiACE Screen for Snapmaker U1 lets you choose which ACE to show on the screen
 
 ## Download
 
-Download **`MultiACE-screen-U1-Windows-v1.33-EN.zip`** from the [Releases](https://github.com/fustvmax-png/multiace-ecran-u1/releases/latest) page, extract it, then run **`MultiACE-screen-U1-EN.exe`**.
+Download **`MultiACE-screen-U1-Windows-v1.34-EN.zip`** from the [Releases](https://github.com/fustvmax-png/multiace-ecran-u1/releases/latest) page, extract it, then run **`MultiACE-screen-U1-EN.exe`**.
 
 ## Installation
 
