@@ -2,7 +2,7 @@
 
 [Français](README.md) | **English**
 
-> **Unofficial project**, not affiliated with Snapmaker.
+> **Unofficial project**, not affiliated with Snapmaker.<br><br>⚠️ **After updating from the screen, restart the printer to reactivate MultiACE.** ✅ Update tested OK by Fabrice.
 
 > [!WARNING]
 > **Warning: community software provided as-is, without warranty. It modifies the printer screen display. Restoring the original is possible at any time with the included restore tool.** **It does not modify the firmware.**
