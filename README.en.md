@@ -5,7 +5,7 @@
 > **Unofficial project**, not affiliated with Snapmaker.
 
 > [!WARNING]
-> **Warning: community software provided as-is, without warranty. It modifies the printer screen display. Restoring the original is possible at any time with the included restore tool.**
+> **Warning: community software provided as-is, without warranty. It modifies the printer screen display. Restoring the original is possible at any time with the included restore tool.** **It does not modify the firmware.**
 
 MultiACE Screen for Snapmaker U1 lets you choose which ACE to show on the screen. In **v1.26**, the loaded spool shows its **type**, **color**, **brand** and **slot**.
 
