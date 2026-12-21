@@ -2,26 +2,27 @@
 
 **Français** | [English](README.en.md)
 
-> **Projet non officiel**, sans affiliation avec Snapmaker.<br><br>⚠️ **Nouveauté v1.33 : l'écran « Updating » bloqué est corrigé, il se ferme automatiquement et la touche MultiACE revient, sans redémarrer l'imprimante.**
+> **Projet non officiel**, sans affiliation avec Snapmaker.<br><br>⚠️ **Nouveauté v1.34 : message « Mise à jour effectuée », fermeture automatique de l'écran et touche MultiACE qui revient, sans redémarrer l'imprimante.**
 
 > [!WARNING]
 > **Avertissement : logiciel communautaire fourni tel quel, sans garantie. Il modifie l'affichage de l'écran de l'imprimante. Le retour à l'origine est possible à tout moment avec l'outil de restauration inclus.** **Ça ne modifie pas le firmware.**
 
-MultiACE écran Snapmaker U1 permet de choisir l'ACE à afficher à l'écran. Dans la **v1.33**, la bobine chargée affiche son **type**, sa **couleur**, sa **marque** et son **emplacement**.
+MultiACE écran Snapmaker U1 permet de choisir l'ACE à afficher à l'écran. Dans la **v1.34**, la bobine chargée affiche son **type**, sa **couleur**, sa **marque** et son **emplacement**.
 
 ![MultiACE écran U1 — démonstration](docs/MultiACE-ecran-U1-v1.26-apercu.png)
 
 **Vidéo complète de démonstration v1.26 :**
 
-[![Regarder la vidéo complète de démonstration MultiACE écran U1 v1.26](docs/MultiACE-ecran-U1-v1.26-apercu.png)](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v1.33/MultiACE-ecran-U1-video-complete-v1.26.mp4)
+[![Regarder la vidéo complète de démonstration MultiACE écran U1 v1.26](docs/MultiACE-ecran-U1-v1.26-apercu.png)](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v1.34/MultiACE-ecran-U1-video-complete-v1.26.mp4)
 
-▶️ [Regarder / télécharger la vidéo complète v1.26](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v1.33/MultiACE-ecran-U1-video-complete-v1.26.mp4)
+▶️ [Regarder / télécharger la vidéo complète v1.26](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v1.34/MultiACE-ecran-U1-video-complete-v1.26.mp4)
 
-## Nouveautés v1.33 : écran « Updating » bloqué corrigé, fermeture automatique, touche MultiACE qui revient
+## Nouveautés v1.34 : message « Mise à jour effectuée », fermeture automatique, touche MultiACE qui revient
 
-- **Écran « Updating » bloqué corrigé** : l'écran « Updating » ne reste plus bloqué après une mise à jour.
+- **Message « Mise à jour effectuée »** : un message confirme la fin de la mise à jour.
 - **Fermeture automatique** : l'écran se ferme automatiquement une fois la mise à jour terminée.
 - **Touche MultiACE qui revient** : la touche MultiACE réapparaît, sans redémarrer l'imprimante.
+- **Écran « Updating » bloqué corrigé** : l'écran « Updating » ne reste plus bloqué après une mise à jour.
 - **Têtes Snapmaker réduites sous ACE Multi Head** : affichage réduit des têtes Snapmaker sous ACE Multi Head.
 - **Origine préflight** : gestion de l'origine dans le préflight.
 - **Bobine chargée** : affichage du type, de la couleur, de la marque et de l'emplacement.
@@ -35,7 +36,7 @@ MultiACE écran Snapmaker U1 permet de choisir l'ACE à afficher à l'écran. Da
 
 ## Téléchargement
 
-Téléchargez **`MultiACE-ecran-U1-Windows-v1.33.zip`** depuis la page [Releases](https://github.com/fustvmax-png/multiace-ecran-u1/releases/latest), décompressez-le, puis lancez **`MultiACE-ecran-U1.exe`**.
+Téléchargez **`MultiACE-ecran-U1-Windows-v1.34.zip`** depuis la page [Releases](https://github.com/fustvmax-png/multiace-ecran-u1/releases/latest), décompressez-le, puis lancez **`MultiACE-ecran-U1.exe`**.
 
 ## Installation
 
