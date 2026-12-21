@@ -74,6 +74,10 @@ Le ZIP contient :
 - **Une imprimante Snapmaker U1 sur le même réseau Wi-Fi.**
 - **Le multiACE de decay71 installé sur l'imprimante.**
 
+## IP affichée en jaune à l'écran de l'imprimante
+
+Si l'adresse IP s'affiche **en jaune** sur l'écran de l'imprimante, cela indique que le **mode debug du firmware paxx12** est actif. Ce mode est nécessaire à l'intégration de MultiACE écran au firmware : **ne le désactivez pas**. Après l'avoir activé, **redémarrez l'imprimante** pour qu'il soit pris en compte.
+
 ## Avertissement
 
 Ce projet est un **logiciel communautaire non officiel**. Il modifie l'affichage de l'écran de l'imprimante. Le retour à l'origine est possible à tout moment avec l'outil de restauration inclus. **Ça ne modifie pas le firmware.**
