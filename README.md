@@ -76,7 +76,7 @@ Le ZIP contient :
 
 ## IP affichée en jaune à l'écran de l'imprimante
 
-Si l'adresse IP s'affiche **en jaune** sur l'écran de l'imprimante, cela indique que le **mode debug du firmware paxx12** est actif. Ce mode est nécessaire à l'intégration de MultiACE écran au firmware : **ne le désactivez pas**. Après l'avoir activé, **redémarrez l'imprimante** pour qu'il soit pris en compte.
+Si l'adresse IP s'affiche **en jaune** sur l'écran de l'imprimante, cela indique que le **mode debug du firmware paxx12** est actif. Ce mode est nécessaire à l'intégration de MultiACE écran au firmware : **ne le désactivez pas**. Après l'avoir activé, **redémarrez l'imprimante** pour qu'il soit pris en compte. Le mode debug ne change rien à l'impression. Pour masquer l'adresse IP affichée en jaune, le firmware paxx12 est nécessaire.
 
 ## Avertissement
 
