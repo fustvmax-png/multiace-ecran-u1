@@ -6,6 +6,13 @@ MultiACE écran Snapmaker U1 permet de choisir l'ACE à afficher à l'écran. Da
 
 ![MultiACE écran U1 — démonstration](docs/MultiACE-ecran-U1-v1.26-apercu.png)
 
+
+**Vidéo complète de démonstration v1.26 :**
+
+[Vidéo complète v1.26](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v1.26/MultiACE-ecran-U1-video-complete-v1.26.mp4)
+
+
+
 ## Nouveautés de la v1.26 : séchage pendant impression, petite touche MultiACE page impression
 
 - **Séchage pendant impression** : le séchage peut se poursuivre pendant l'impression.
