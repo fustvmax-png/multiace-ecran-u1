@@ -7,18 +7,18 @@
 > [!WARNING]
 > **Warning: community software provided as-is, without warranty. It modifies the printer screen display. Restoring the original is possible at any time with the included restore tool.** **It does not modify the firmware.**
 
-MultiACE Screen for Snapmaker U1 lets you choose which ACE to show on the screen. In **v1.26**, the loaded spool shows its **type**, **color**, **brand** and **slot**.
+MultiACE Screen for Snapmaker U1 lets you choose which ACE to show on the screen. In **v1.28**, the loaded spool shows its **type**, **color**, **brand** and **slot**.
 
 ![MultiACE Screen for Snapmaker U1 — demo](docs/MultiACE-ecran-U1-v1.26-apercu.png)
 
 **Full v1.26 demo video:**
 
-[Full v1.26 video](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v1.26/MultiACE-ecran-U1-video-complete-v1.26.mp4)
+[Full v1.26 video](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v1.28/MultiACE-ecran-U1-video-complete-v1.26.mp4)
 
-## What's new in v1.26: drying while printing, small MultiACE key on the print page
+## What's new in v1.28: drying while printing, small MultiACE key on the print page, screen update
 
 - **Drying while printing**: drying can continue during a print.
-- **Small MultiACE key on the print page**: added a small MultiACE key on the print page.
+- **small MultiACE key on the print page, screen update**: added a small MultiACE key on the print page.
 - **Languages**: interface in several languages; **preflight**: check before printing; **queue**: print queue; **Plus**: Plus features; **Spools**: spool management; **Config**: settings; **filament grid**: filaments shown as a grid; **mounted photos**.
 - **MultiACE key** on the first home screen, aligned with the other keys.
 - **Green frame** around the active ACE (printing or drying).
@@ -36,7 +36,7 @@ MultiACE Screen for Snapmaker U1 lets you choose which ACE to show on the screen
 
 ## Installation
 
-1. Download and unzip **MultiACE-ecran-U1-Windows-v1.26.zip** from the [Releases](../../releases) page.
+1. Download and unzip **MultiACE-ecran-U1-Windows-v1.28.zip** from the [Releases](../../releases) page.
 2. Run **1-Installer-MultiACE.bat**.
 3. Enter **your U1's IP address**.
 4. Installation happens **automatically** on the printer, then the screen restarts.
