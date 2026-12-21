@@ -7,18 +7,18 @@
 > [!WARNING]
 > **Avertissement : logiciel communautaire fourni tel quel, sans garantie. Il modifie l'affichage de l'écran de l'imprimante. Le retour à l'origine est possible à tout moment avec l'outil de restauration inclus.** **Ça ne modifie pas le firmware.**
 
-MultiACE écran Snapmaker U1 permet de choisir l'ACE à afficher à l'écran. Dans la **v1.26**, la bobine chargée affiche son **type**, sa **couleur**, sa **marque** et son **emplacement**.
+MultiACE écran Snapmaker U1 permet de choisir l'ACE à afficher à l'écran. Dans la **v1.28**, la bobine chargée affiche son **type**, sa **couleur**, sa **marque** et son **emplacement**.
 
 ![MultiACE écran U1 — démonstration](docs/MultiACE-ecran-U1-v1.26-apercu.png)
 
 
 **Vidéo complète de démonstration v1.26 :**
 
-[Vidéo complète v1.26](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v1.26/MultiACE-ecran-U1-video-complete-v1.26.mp4)
+[Vidéo complète v1.26](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v1.28/MultiACE-ecran-U1-video-complete-v1.26.mp4)
 
 
 
-## Nouveautés de la v1.26 : séchage pendant impression, petite touche MultiACE page impression
+## Nouveautés de la v1.28 : séchage pendant impression, petite touche MultiACE page impression, mise à jour de l'écran
 
 - **Séchage pendant impression** : le séchage peut se poursuivre pendant l'impression.
 - **Petite touche MultiACE sur la page d'impression** : ajout d'une petite touche MultiACE sur la page d'impression.
@@ -39,7 +39,7 @@ MultiACE écran Snapmaker U1 permet de choisir l'ACE à afficher à l'écran. Da
 
 ## Installation
 
-1. Téléchargez et décompressez **MultiACE-ecran-U1-Windows-v1.26.zip** depuis les [Releases](../../releases).
+1. Téléchargez et décompressez **MultiACE-ecran-U1-Windows-v1.28.zip** depuis les [Releases](../../releases).
 2. Lancez **1-Installer-MultiACE.bat**.
 3. Saisissez l'**adresse IP de votre U1**.
 4. L'installation se fait **automatiquement** sur l'imprimante, puis l'écran redémarre.
