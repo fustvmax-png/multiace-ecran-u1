@@ -77,6 +77,10 @@ The ZIP contains:
 - **A Snapmaker U1 printer on the same Wi-Fi network.**
 - **decay71's multiACE installed on the printer.**
 
+## IP address shown in yellow on the printer screen
+
+If the IP address is shown **in yellow** on the printer screen, this indicates that **debug mode in the paxx12 firmware** is enabled. This mode is required for the MultiACE screen firmware integration: **do not disable it**. After enabling it, **restart the printer** so that it takes effect.
+
 ## Warning
 
 This project is **unofficial community software**. It modifies the printer screen display. Restoring the original is possible at any time with the included restore tool. **It does not modify the firmware.**
