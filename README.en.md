@@ -79,7 +79,7 @@ The ZIP contains:
 
 ## IP address shown in yellow on the printer screen
 
-If the IP address is shown **in yellow** on the printer screen, this indicates that **debug mode in the paxx12 firmware** is enabled. This mode is required for the MultiACE screen firmware integration: **do not disable it**. After enabling it, **restart the printer** so that it takes effect.
+If the IP address is shown **in yellow** on the printer screen, this indicates that **debug mode in the paxx12 firmware** is enabled. This mode is required for the MultiACE screen firmware integration: **do not disable it**. After enabling it, **restart the printer** so that it takes effect. Debug mode does not affect printing. Hiding the yellow IP address requires the paxx12 firmware.
 
 ## Warning
 
