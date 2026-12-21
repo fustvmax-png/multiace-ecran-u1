@@ -2,12 +2,13 @@
 
 > **Projet non officiel**, sans affiliation avec Snapmaker.
 
-MultiACE écran Snapmaker U1 permet de choisir l'ACE à afficher à l'écran. Dans la **v1.13**, la bobine chargée affiche son **type**, sa **couleur**, sa **marque** et son **emplacement**.
+MultiACE écran Snapmaker U1 permet de choisir l'ACE à afficher à l'écran. Dans la **v1.14**, la bobine chargée affiche son **type**, sa **couleur**, sa **marque** et son **emplacement**.
 
 ![MultiACE écran U1 — démonstration](docs/MultiACE-ecran-U1-demo.jpg)
 
-## Nouveautés de la v1.13
+## Nouveautés de la v1.14
 
+- **Touche MultiACE sur le premier écran d'accueil uniquement** : elle disparaît sur les autres écrans et revient à l'accueil.
 - **Touche alignée** à l'écran.
 - **Cadre vert** sur le **slot** (emplacement) sélectionné.
 - Fonctionne aussi avec **1 seul ACE**.
@@ -20,30 +21,30 @@ Avant de commencer, préparez :
 
 - un **PC sous Windows** ;
 - l'**adresse IP** qui sera demandée par l'installateur : notez-la avant de lancer l'installation ;
-- l'équipement à joindre **allumé** et accessible depuis le PC — si l'adresse IP est une adresse locale, le PC et l'équipement doivent être sur le même réseau local ;
-- un dossier facile à retrouver pour décompresser l'archive ZIP.
+- l'**équipement MultiACE déjà installé** et un **ACE chargé avec des bobines** (marque, type, couleur et emplacement renseignés pour chaque bobine) ;
+- un **dossier où vous avez le droit d'écrire** : par exemple **Bureau**, **Documents**, **Téléchargements** ou un dossier que vous créez vous-même.
 
-> Ne lancez pas l'installateur directement depuis l'archive ZIP : décompressez-la d'abord (étape 2).
+> Ne lancez **pas** l'installation depuis un dossier système comme `C:\Windows` ou `C:\Program Files`, où Windows peut refuser d'écrire les fichiers.
 
-## Installation pas à pas
+## Installation
 
-1. **Téléchargez** `MultiACE-ecran-U1-Windows-v1.13.zip` depuis la page **Releases** de ce dépôt. La vidéo de démonstration `MultiACE-ecran-U1-demo.mp4` y est aussi disponible.
-2. **Décompressez** l'archive ZIP dans un dossier facile à retrouver (clic droit → « Extraire tout… »).
-3. Dans le dossier décompressé, lancez l'installateur **« 1-Installer… »**.
-4. Quand l'installateur le demande, saisissez l'**adresse IP** notée dans les prérequis, puis tapez **`o`** pour confirmer.
-5. Lancez ensuite l'essai **« 2-… »** pour vérifier que tout fonctionne.
-6. À la **première utilisation**, suivez les indications affichées à l'écran.
-7. Utilisez les **4 boutons** pour choisir l'ACE à afficher : le **cadre vert** repère le **slot** sélectionné. Cela fonctionne aussi avec **1 seul ACE**.
-8. Pour **revenir en arrière**, faites un **appui long** sur le bouton retour.
+1. Téléchargez **`MultiACE-ecran-U1-Windows-v1.14.zip`** depuis la dernière release, sur la droite de cette page (rubrique **Releases**).
+2. Décompressez le ZIP dans un dossier où vous avez le droit d'écrire (par exemple le **Bureau**).
+3. Dans le dossier décompressé, lancez **`INSTALLER.bat`**.
+4. Quand l'adresse IP est demandée, saisissez-la et validez. Si vous ne savez pas quoi mettre, appuyez simplement sur **Entrée**.
+5. Lancez ensuite **`LANCER.bat`**.
+6. À la première utilisation, suivez les indications affichées à l'écran.
+7. Utilisez le bouton **MultiACE** à l'écran pour choisir l'ACE à afficher.
+8. Pour arrêter, fermez la fenêtre **MultiACE** ou utilisez **`ARRETER.bat`**.
 
 ## Mise à jour
 
 Il n'y a **pas de mise à jour automatique**. Pour passer à une nouvelle version :
 
-1. Téléchargez le nouveau ZIP depuis la page **Releases**.
-2. Décompressez-le dans un nouveau dossier.
-3. Relancez l'installation pas à pas ci-dessus.
+1. Téléchargez le nouveau ZIP depuis la dernière release (rubrique **Releases**, sur la droite de cette page).
+2. Décompressez-le dans un dossier où vous avez le droit d'écrire, comme pour l'installation.
+3. Relancez **`INSTALLER.bat`**, puis **`LANCER.bat`**, comme ci-dessus.
 
 ## Avertissement
 
-Projet non officiel, fourni sans garantie : utilisez-le à vos risques et périls.
+Projet non officiel, sans affiliation avec Snapmaker. À utiliser à vos risques et périls.
