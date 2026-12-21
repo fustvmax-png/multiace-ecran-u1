@@ -6,11 +6,11 @@
 
 MultiACE Screen for Snapmaker U1 lets you choose which ACE to show on the screen. In **v1.26**, the loaded spool shows its **type**, **color**, **brand** and **slot**.
 
-![MultiACE Screen for Snapmaker U1](docs/apercu-multiace-ecran-u1.png)
+![MultiACE Screen for Snapmaker U1 — demo](docs/MultiACE-ecran-U1-v1.26-apercu.png)
 
 **Full v1.26 demo video:**
 
-[Full v1.26 video](https://github.com/user-attachments/assets/4c3fae4a-8bfc-4e3b-81a5-2b5fb4ce7b64)
+[Full v1.26 video](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v1.26/MultiACE-ecran-U1-video-complete-v1.26.mp4)
 
 ## What's new in v1.26: drying while printing, small MultiACE key on the print page
 
