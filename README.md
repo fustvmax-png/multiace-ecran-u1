@@ -2,7 +2,7 @@
 
 **Français** | [English](README.en.md)
 
-> **Projet non officiel**, sans affiliation avec Snapmaker.<br><br>⚠️ **Nouveauté v1.34 : message « Mise à jour effectuée », fermeture automatique de l'écran et touche MultiACE qui revient, sans redémarrer l'imprimante.**
+> **Projet non officiel et indépendant**, sans affiliation avec Snapmaker. Il ne fait pas partie du projet **multiACE** de **decay71**.<br><br>⚠️ **Nouveauté v1.34 : message « Mise à jour effectuée », fermeture automatique de l'écran et touche MultiACE qui revient, sans redémarrer l'imprimante.**
 
 > [!WARNING]
 > **Avertissement : logiciel communautaire fourni tel quel, sans garantie. Il modifie l'affichage de l'écran de l'imprimante. Le retour à l'origine est possible à tout moment avec l'outil de restauration inclus.** **Ça ne modifie pas le firmware.**
@@ -51,3 +51,7 @@ L'outil de restauration inclus permet de revenir à l'affichage d'origine à tou
 ## Licence
 
 Voir le fichier [LICENSE](LICENSE).
+
+## Remerciements
+
+Un grand merci à **decay71** pour son projet **multiACE**, pour son installation et pour son travail énorme.
