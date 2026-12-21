@@ -2,15 +2,16 @@
 
 > **Projet non officiel**, sans affiliation avec Snapmaker.
 
-MultiACE écran Snapmaker U1 permet de choisir l'ACE à afficher à l'écran. Dans la **v1.14**, la bobine chargée affiche son **type**, sa **couleur**, sa **marque** et son **emplacement**.
+MultiACE écran Snapmaker U1 permet de choisir l'ACE à afficher à l'écran. Dans la **v1.25**, la bobine chargée affiche son **type**, sa **couleur**, sa **marque** et son **emplacement**.
 
-![MultiACE écran U1 — démonstration](docs/MultiACE-ecran-U1-demo.jpg)
+![MultiACE écran U1 — démonstration](docs/MultiACE-ecran-U1-v1.25-apercu.png)
 
-## Nouveautés de la v1.14
+## Nouveautés de la v1.25 : langues, préflight, file, Plus, Spools, Config, grille filaments, photos montées
 
-- **Touche MultiACE sur le premier écran d'accueil uniquement** : elle disparaît sur les autres écrans et revient à l'accueil.
+- **Langues** : interface en plusieurs langues ; **préflight** : vérification avant impression ; **file** : file d'impression ; **Plus** : fonctions Plus ; **Spools** : gestion des bobines ; **Config** : configuration ; **grille filaments** : filaments en grille ; **photos montées** : aperçu v1.25 ci-dessus. **Touche MultiACE sur le premier écran d'accueil uniquement** : elle disparaît sur les autres écrans et revient à l'accueil.
 - **Touche alignée** à l'écran.
-- **Cadre vert** sur le **slot** (emplacement) sélectionné.
+- **Cadre vert** sur le **slot**
+- (emplacement) sélectionné.
 - Fonctionne aussi avec **1 seul ACE**.
 - Indications à la **première utilisation**.
 - **Pas de mise à jour automatique** : les mises à jour se font manuellement (voir « Mise à jour » ci-dessous).
@@ -28,7 +29,7 @@ Avant de commencer, préparez :
 
 ## Installation
 
-1. Téléchargez **`MultiACE-ecran-U1-Windows-v1.14.zip`** depuis la dernière release, sur la droite de cette page (rubrique **Releases**).
+1. Téléchargez **`MultiACE-ecran-U1-Windows-v1.25.zip`** depuis la dernière release, sur la droite de cette page (rubrique **Releases**).
 2. Décompressez le ZIP dans un dossier où vous avez le droit d'écrire (par exemple le **Bureau**).
 3. Dans le dossier décompressé, lancez **`INSTALLER.bat`**.
 4. Quand l'adresse IP est demandée, saisissez-la et validez. Si vous ne savez pas quoi mettre, appuyez simplement sur **Entrée**.
