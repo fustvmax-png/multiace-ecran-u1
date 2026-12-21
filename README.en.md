@@ -2,21 +2,24 @@
 
 [Français](README.md) | **English**
 
-> **Unofficial project**, not affiliated with Snapmaker.<br><br>⚠️ **After updating from the screen, you can reactivate MultiACE without restarting the printer (new in v1.29).** ✅ Update tested OK by Fabrice.
+> **Unofficial project**, not affiliated with Snapmaker.<br><br>⚠️ **After updating from the screen, you can reactivate MultiACE without restarting the printer.** ✅ Update tested OK by Fabrice.
 
 > [!WARNING]
 > **Warning: community software provided as-is, without warranty. It modifies the printer screen display. Restoring the original is possible at any time with the included restore tool.** **It does not modify the firmware.**
 
-MultiACE Screen for Snapmaker U1 lets you choose which ACE to show on the screen. In **v1.29**, the loaded spool shows its **type**, **color**, **brand** and **slot**.
+MultiACE Screen for Snapmaker U1 lets you choose which ACE to show on the screen. In **v1.30**, the loaded spool shows its **type**, **color**, **brand** and **slot**.
 
 ![MultiACE Screen for Snapmaker U1 — demo](docs/MultiACE-ecran-U1-v1.26-apercu.png)
 
 **Full v1.26 demo video:**
 
-[Full v1.26 video](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v1.29/MultiACE-ecran-U1-video-complete-v1.26.mp4)
+[Full v1.26 video](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v1.30/MultiACE-ecran-U1-video-complete-v1.26.mp4)
 
-## What's new in v1.29: reactivate without restarting, complete English installer, easier SSH
+## What's new in v1.30: better language detection, English by default, remembered choice
 
+- **Improved language detection**: the screen language is detected more reliably.
+- **English by default**: if the language is not detected, the display falls back to English.
+- **Remembered language choice**: in **Plus → Language**, your language choice is remembered.
 - **Reactivate without restarting**: after updating from the screen, MultiACE can be reactivated without restarting the printer.
 - **Complete English installer**: the English installer is now complete (see the EN ZIP in the Releases).
 - **Changed SSH key handled**: the installer handles the case where the printer's SSH key has changed.
@@ -43,7 +46,7 @@ MultiACE Screen for Snapmaker U1 lets you choose which ACE to show on the screen
 ## Installation
 
 1. Enable **SSH** in the printer's **paxx12** firmware, before starting the installation.
-2. Download and unzip **MultiACE-screen-U1-Windows-v1.29-EN.zip** from the [Releases](../../releases).
+2. Download and unzip **MultiACE-screen-U1-Windows-v1.30-EN.zip** from the [Releases](../../releases).
 3. Run **1-Installer-MultiACE.bat**.
 4. Enter your U1's **IP address**.
 5. If an SSH password is requested, type it: **nothing is shown while typing, that's normal**. If the printer's SSH key has changed, the installer handles that case.
@@ -54,6 +57,7 @@ MultiACE Screen for Snapmaker U1 lets you choose which ACE to show on the screen
 
 - To update, simply run **1-Installer-MultiACE.bat** again with the new version.
 - After updating from the screen, reactivate MultiACE **without restarting the printer**.
+- To change the language, go to **Plus → Language**: your choice is remembered.
 - To return to the original display, run **2-Restaurer-origine.bat**.
 
 ## Disclaimer
