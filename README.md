@@ -71,7 +71,7 @@ Le ZIP contient :
 ## Prérequis
 
 - **Un PC Windows.**
-- **Une imprimante Snapmaker U1 sur le même réseau Wi-Fi.**
+- **Une imprimante Snapmaker U1 sur le même réseau Wi-Fi. ⚠️ Ne connectez pas l’imprimante à un répéteur Wi-Fi, notamment un Deco : le Deco attribue une adresse IP se terminant par `100`.**
 - **Le multiACE de decay71 installé sur l'imprimante.**
 
 ## IP affichée en jaune à l'écran de l'imprimante
