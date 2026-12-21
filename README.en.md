@@ -2,38 +2,38 @@
 
 [Français](README.md) | **English**
 
-> **Unofficial, independent project**, not affiliated with Snapmaker. It is not part of **decay71**'s **multiACE** project.<br><br>⚠️ **New version v1.40 — Latest: FR and EN ZIPs and videos in the release Assets.**
+> **Unofficial, independent project**, not affiliated with Snapmaker. It is not part of **decay71**'s **multiACE** project.<br><br>⚠️ **New version v1.41 — Latest: FR and EN ZIPs and videos in the release Assets.**
 
 > [!WARNING]
 > **Warning: community software provided as-is, without warranty. It modifies the printer screen display. Restoring the original is possible at any time with the included restore tool.** **It does not modify the firmware.**
 
-MultiACE Screen for Snapmaker U1 lets you choose which ACE to show on the screen. In **v1.40**, the loaded spool shows its **type**, **color**, **brand** and **slot**.
+MultiACE Screen for Snapmaker U1 lets you choose which ACE to show on the screen. In **v1.41**, the loaded spool shows its **type**, **color**, **brand** and **slot**.
 
 ![MultiACE Screen for Snapmaker U1 — demo](docs/MultiACE-ecran-U1-v1.26-apercu.png)
 
 **Full v1.26 demo video:**
 
-[![Watch the full MultiACE Screen for Snapmaker U1 v1.26 demo video](docs/MultiACE-ecran-U1-v1.26-apercu.png)](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v1.40/MultiACE-ecran-U1-video-complete-v1.26.mp4)
+[![Watch the full MultiACE Screen for Snapmaker U1 v1.26 demo video](docs/MultiACE-ecran-U1-v1.26-apercu.png)](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v1.41/MultiACE-ecran-U1-video-complete-v1.26.mp4)
 
 **Short demo:**
 
-[![Watch the short MultiACE Screen for Snapmaker U1 demo](docs/MultiACE-ecran-U1-v1.26-apercu.png)](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v1.40/MultiACE-ecran-U1-demo.mp4)
+[![Watch the short MultiACE Screen for Snapmaker U1 demo](docs/MultiACE-ecran-U1-v1.26-apercu.png)](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v1.41/MultiACE-ecran-U1-demo.mp4)
 
-## Download v1.40
+## Download v1.41
 
-**[⬇️ Download MultiACE Screen for Snapmaker U1 v1.40 (Windows ZIP)](https://github.com/fustvmax-png/multiace-ecran-u1/releases/latest)**
+**[⬇️ Download MultiACE Screen for Snapmaker U1 v1.41 (Windows ZIP)](https://github.com/fustvmax-png/multiace-ecran-u1/releases/latest)**
 
-1. Download `MultiACE-screen-U1-Windows-v1.40-EN.zip` (EN) or `MultiACE-ecran-U1-Windows-v1.40.zip` (FR) from the **Assets** of the latest release.
+1. Download `MultiACE-screen-U1-Windows-v1.41-EN.zip` (EN) or `MultiACE-ecran-U1-Windows-v1.41.zip` (FR) from the **Assets** of the latest release.
 2. Unzip it on your Windows PC.
 3. Run `MultiACE-screen-U1.exe` (EN) or `MultiACE-ecran-U1.exe` (FR).
 
-## What's new in v1.40
+## What's new in v1.41
 
-- **New version v1.40 published as Latest.**
-- **English ZIP: `MultiACE-screen-U1-Windows-v1.40-EN.zip` in Assets.**
-- **French ZIP: `MultiACE-ecran-U1-Windows-v1.40.zip` in Assets.**
+- **New version v1.41 published as Latest.**
+- **English ZIP: `MultiACE-screen-U1-Windows-v1.41-EN.zip` in Assets.**
+- **French ZIP: `MultiACE-ecran-U1-Windows-v1.41.zip` in Assets.**
 - **Videos (full presentation and short demo) in Assets.**
-- **Previous versions kept: v1.39, v1.38, v1.37, v1.36 and earlier remain available in Releases.**
+- **Previous versions kept: v1.40, v1.39, v1.38, v1.37, v1.36 and earlier remain available in Releases.**
 
 ## What's new in v1.39
 
