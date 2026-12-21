@@ -1,5 +1,7 @@
 # MultiACE écran Snapmaker U1
 
+**Français** | [English](README.en.md)
+
 > **Projet non officiel**, sans affiliation avec Snapmaker.
 
 MultiACE écran Snapmaker U1 permet de choisir l'ACE à afficher à l'écran. Dans la **v1.26**, la bobine chargée affiche son **type**, sa **couleur**, sa **marque** et son **emplacement**.
