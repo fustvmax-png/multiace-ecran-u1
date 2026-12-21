@@ -2,7 +2,7 @@
 
 [Français](README.md) | **English**
 
-> **Unofficial project**, not affiliated with Snapmaker.<br><br>⚠️ **New in v1.34: “Update completed” message, automatic closing of the screen and the MultiACE button comes back, without restarting the printer.**
+> **Unofficial, independent project**, not affiliated with Snapmaker. It is not part of **decay71**'s **multiACE** project.<br><br>⚠️ **New in v1.34: “Update completed” message, automatic closing of the screen and the MultiACE button comes back, without restarting the printer.**
 
 > [!WARNING]
 > **Warning: community software provided as-is, without warranty. It modifies the printer screen display. Restoring the original is possible at any time with the included restore tool.** **It does not modify the firmware.**
@@ -51,3 +51,7 @@ The included restore tool lets you return to the original display at any time.
 ## Licence
 
 See the [LICENSE](LICENSE) file.
+
+## Acknowledgements
+
+Many thanks to **decay71** for the **multiACE** project, for its installation and for the enormous amount of work behind it.
