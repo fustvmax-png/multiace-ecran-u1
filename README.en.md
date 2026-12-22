@@ -32,8 +32,8 @@
 
 | | File | Link |
 |---|---|---|
-| 🇬🇧 **English** | `MultiACE-screen-U1-Windows-v1.43-EN.zip` | **[Download the EN ZIP](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v1.43/MultiACE-screen-U1-Windows-v1.43-EN.zip)** |
-| 🇫🇷 **Français** | `MultiACE-ecran-U1-Windows-v1.43.zip` | **[Télécharger le ZIP FR](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v1.43/MultiACE-ecran-U1-Windows-v1.43.zip)** |
+| 🖥️ **Windows graphical installer** | `MultiACE-Installer.exe` | **[⬇ Download the installer](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v1.43/MultiACE-Installer.exe)** |
+
 
 Current version: **v1.43 (Latest)** —
 **New in v1.43:** **Normal / Development** choice in **More → Update** — Normal (default) is the tested version, Development is untested and for trying out only; stopping Development returns to the normal version. [see the Release](https://github.com/fustvmax-png/multiace-ecran-u1/releases/tag/v1.43).
@@ -92,15 +92,19 @@ before. Nothing is replaced.
 
 ## Easy install (Windows) — graphical installer
 
-Download **MultiACE-Installer.exe** from the latest release, double-click, type the printer IP address and the SSH password, click **Install**. Not while printing, paxx12 SSH enabled first. Normal version v1.43 installed over the previous one.
+<p align="center"><img src="docs/MultiACE-Installer-graphique-apercu.png" alt="MultiACE graphical installer" width="720"></p>
+
+
+
+Download **[MultiACE-Installer.exe](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v1.43/MultiACE-Installer.exe)** (direct link), double-click, type the printer IP address and the SSH password, click **Install**. Not while printing, paxx12 SSH enabled first. Normal version v1.43 installed over the previous one.
 
 Unsigned program: Windows SmartScreen may warn, More info then Run anyway only if the file really comes from here. Fingerprint in SHA256SUMS.
 
 **Uninstall** removes only our program. Debug mode, yellow IP, and decay71's multiACE are kept. Does not modify the firmware, the original screen or its settings.
 
-### Install
+### Install (ZIP method, advanced)
 
-1. Download the ZIP above and **extract the whole ZIP** into a new folder.
+1. Download the ZIP from the v1.43 release files and **extract the whole ZIP** into a new folder.
 2. Double-click **`1-Install.bat`**, type the **printer IP**, confirm
    with **`y`**, type the SSH password if asked.
    > 💡 While typing the password, **nothing is displayed: that is
@@ -132,7 +136,7 @@ The `paquet-multiace.dat` file is the program: do not open it,
 
 ## 🔄 Updating (afterwards, from the screen)
 
-After the first ZIP installation, no PC needed:
+After the first installation, no PC needed:
 
 - If a newer version exists, an **“Update available — Tap to update”**
   banner appears automatically on the ACE screen.
