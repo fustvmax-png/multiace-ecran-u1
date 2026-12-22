@@ -32,8 +32,8 @@
 
 | | Fichier | Lien |
 |---|---|---|
-| 🇫🇷 **Français** | `MultiACE-ecran-U1-Windows-v1.43.zip` | **[Télécharger le ZIP FR](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v1.43/MultiACE-ecran-U1-Windows-v1.43.zip)** |
-| 🇬🇧 **English** | `MultiACE-screen-U1-Windows-v1.43-EN.zip` | **[Download the EN ZIP](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v1.43/MultiACE-screen-U1-Windows-v1.43-EN.zip)** |
+| 🖥️ **Installateur graphique Windows** | `MultiACE-Installer.exe` | **[⬇ Télécharger l’installateur](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v1.43/MultiACE-Installer.exe)** |
+
 
 Version actuelle : **v1.43 (Latest)** —
 **Nouveau en v1.43 :** choix **Normal / Développement** dans **Plus → Mise à jour** — Normal (par défaut) est la version testée, Développement est non testée et à essayer seulement ; arrêter Développement revient à la version normale. [voir la Release](https://github.com/fustvmax-png/multiace-ecran-u1/releases/tag/v1.43).
@@ -92,15 +92,18 @@ remplacé.
 
 ## Installation facile (Windows) — installateur graphique
 
-Téléchargez **MultiACE-Installer.exe** dans la dernière version, double-cliquez, tapez l'IP de l'imprimante et le mot de passe SSH, cliquez **Installer**. Hors impression, SSH paxx12 activé avant. Version normale v1.43 installée par-dessus l'ancienne.
+<p align="center"><img src="docs/MultiACE-Installer-graphique-apercu.png" alt="Installateur graphique MultiACE" width="720"></p>
+
+
+Téléchargez **[MultiACE-Installer.exe](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v1.43/MultiACE-Installer.exe)** en lien direct, double-cliquez, tapez l'IP de l'imprimante et le mot de passe SSH, cliquez **Installer**. Hors impression, SSH paxx12 activé avant. Version normale v1.43 installée par-dessus l'ancienne.
 
 Programme non signé : Windows SmartScreen peut avertir, Informations complémentaires puis Exécuter quand même seulement si le fichier vient bien d'ici. Empreinte dans SHA256SUMS.
 
 **Désinstaller** retire juste notre programme. Le mode debug, IP jaune, et le multiACE de decay71 sont gardés. Ne modifie ni le firmware, ni l'écran d'origine, ni ses réglages.
 
-### Installer
+### Installer (méthode ZIP, avancée)
 
-1. Téléchargez le ZIP ci-dessus et **décompressez tout le ZIP** dans un
+1. Téléchargez le ZIP depuis les fichiers de la version v1.43 et **décompressez tout le ZIP** dans un
    nouveau dossier.
 2. Double-cliquez **`1-Installer.bat`**, tapez l'**IP de l'imprimante**,
    confirmez avec **`o`**, tapez le mot de passe SSH si demandé.
@@ -134,7 +137,7 @@ Le fichier `paquet-multiace.dat` est le programme : ne pas l'ouvrir,
 
 ## 🔄 Mise à jour (ensuite, depuis l'écran)
 
-Après la première installation par ZIP, plus besoin du PC :
+Après la première installation, plus besoin du PC :
 
 - Si une version plus récente existe, un bandeau
   **« Mise à jour disponible — Touchez pour mettre à jour »** apparaît
