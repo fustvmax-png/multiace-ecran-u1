@@ -90,6 +90,14 @@ before. Nothing is replaced.
 > and make you lose access to Fluidd and your slicers.
 > Connect the printer directly to your router's Wi-Fi.
 
+## Easy install (Windows) — graphical installer
+
+Download **MultiACE-Installer.exe** from the latest release, double-click, type the printer IP address and the SSH password, click **Install**. Not while printing, paxx12 SSH enabled first. Normal version v1.43 installed over the previous one.
+
+Unsigned program: Windows SmartScreen may warn, More info then Run anyway only if the file really comes from here. Fingerprint in SHA256SUMS.
+
+**Uninstall** removes only our program. Debug mode, yellow IP, and decay71's multiACE are kept. Does not modify the firmware, the original screen or its settings.
+
 ### Install
 
 1. Download the ZIP above and **extract the whole ZIP** into a new folder.
