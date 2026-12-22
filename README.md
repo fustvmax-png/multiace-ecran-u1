@@ -90,6 +90,14 @@ remplacé.
 > **100** et vous faire perdre l'accès à Fluidd et aux slicers.
 > Connectez l'imprimante directement au Wi-Fi de votre box.
 
+## Installation facile (Windows) — installateur graphique
+
+Téléchargez **MultiACE-Installer.exe** dans la dernière version, double-cliquez, tapez l'IP de l'imprimante et le mot de passe SSH, cliquez **Installer**. Hors impression, SSH paxx12 activé avant. Version normale v1.43 installée par-dessus l'ancienne.
+
+Programme non signé : Windows SmartScreen peut avertir, Informations complémentaires puis Exécuter quand même seulement si le fichier vient bien d'ici. Empreinte dans SHA256SUMS.
+
+**Désinstaller** retire juste notre programme. Le mode debug, IP jaune, et le multiACE de decay71 sont gardés. Ne modifie ni le firmware, ni l'écran d'origine, ni ses réglages.
+
 ### Installer
 
 1. Téléchargez le ZIP ci-dessus et **décompressez tout le ZIP** dans un
