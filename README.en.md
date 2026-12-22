@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img alt="Version v1.42 Latest" src="https://img.shields.io/badge/version-v1.42%20Latest-10b981?style=for-the-badge">
+  <img alt="Version v1.43 Latest" src="https://img.shields.io/badge/version-v1.43%20Latest-10b981?style=for-the-badge">
   <img alt="1 to 4 ACE" src="https://img.shields.io/badge/ACE-1%20to%204-0f766e?style=for-the-badge">
   <img alt="9 languages" src="https://img.shields.io/badge/languages-9-334155?style=for-the-badge">
   <img alt="Unofficial project" src="https://img.shields.io/badge/project-unofficial-f59e0b?style=for-the-badge">
@@ -28,22 +28,22 @@
 
 ---
 
-## ⬇️ Download v1.42
+## ⬇️ Download v1.43
 
 | | File | Link |
 |---|---|---|
-| 🇬🇧 **English** | `MultiACE-screen-U1-Windows-v1.42-EN.zip` | **[Download the EN ZIP](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v1.42/MultiACE-screen-U1-Windows-v1.42-EN.zip)** |
-| 🇫🇷 **Français** | `MultiACE-ecran-U1-Windows-v1.42.zip` | **[Télécharger le ZIP FR](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v1.42/MultiACE-ecran-U1-Windows-v1.42.zip)** |
+| 🇬🇧 **English** | `MultiACE-screen-U1-Windows-v1.43-EN.zip` | **[Download the EN ZIP](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v1.43/MultiACE-screen-U1-Windows-v1.43-EN.zip)** |
+| 🇫🇷 **Français** | `MultiACE-ecran-U1-Windows-v1.43.zip` | **[Télécharger le ZIP FR](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v1.43/MultiACE-ecran-U1-Windows-v1.43.zip)** |
 
-Current version: **v1.42 (Latest)** —
-[see the Release](https://github.com/fustvmax-png/multiace-ecran-u1/releases/tag/v1.42).
+Current version: **v1.43 (Latest)** —
+**New in v1.43:** **Normal / Development** choice in **More → Update** — Normal (default) is the tested version, Development is untested and for trying out only; stopping Development returns to the normal version. [see the Release](https://github.com/fustvmax-png/multiace-ecran-u1/releases/tag/v1.43).
 **Older versions are kept** in the
 [Releases](https://github.com/fustvmax-png/multiace-ecran-u1/releases).
 
 ### 🎬 Videos
 
-- ▶️ **[Full video](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v1.42/MultiACE-ecran-U1-video-complete-v1.26.mp4)** — complete installation and use
-- ▶️ **[Short demo](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v1.42/MultiACE-ecran-U1-demo.mp4)**
+- ▶️ **[Full video](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v1.43/MultiACE-ecran-U1-video-complete-v1.26.mp4)** — complete installation and use
+- ▶️ **[Short demo](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v1.43/MultiACE-ecran-U1-demo.mp4)**
 
 ---
 
@@ -171,5 +171,5 @@ affiliated with Snapmaker. Test carefully, on a small part first.
 
 <p align="center">
   <strong>App made by fustvmax-png</strong><br>
-  MultiACE U1 screen <strong>v1.42</strong> · Unofficial project, not affiliated with Snapmaker
+  MultiACE U1 screen <strong>v1.43</strong> · Unofficial project, not affiliated with Snapmaker
 </p>
