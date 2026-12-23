@@ -42,7 +42,7 @@ Redesigned home screen with a photo of the ACE units and spools in their real co
 </td>
 <td valign="top">
 
-**[⬇️ Download the Windows installer (.exe) — direct link](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v1.43/MultiACE-Installateur-Windows.exe)**
+**[⬇️ Download the Windows installer (.exe) — direct link](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v1.43/MultiACE-Installer.exe)**
 
 The current Windows installer photo and direct link are kept while waiting for the new installer. The installer detects the printer on your network, checks the existing installation and installs the Normal channel over it, without redoing everything. Double-click the downloaded file and follow the wizard.
 
