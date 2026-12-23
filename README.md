@@ -93,3 +93,13 @@ Une question ou un souci ? Ouvrez une [issue](https://github.com/fustvmax-png/mu
 ---
 
 <p align="center">MultiACE écran U1 — v2.0.2 (Latest) · Ancienne version v1.43 conservée</p>
+
+## Avertissements importants
+
+- **SSH du firmware paxx12 : activez-le avant** de lancer l'installateur MultiACE (avant toute installation ou mise à jour).
+- **Installez hors impression** : ne lancez jamais l'installation pendant qu'une impression est en cours.
+- **IP en jaune / mode debug : c'est nécessaire, gardez-le.** L'adresse IP affichée en jaune et le mode debug sont nécessaires au fonctionnement de MultiACE ; laissez-les activés. Cela **ne change rien à l'impression**.
+- **Pas de répéteur Wi-Fi Deco** : n'utilisez pas de répéteur Wi-Fi (type Deco) entre l'imprimante et le réseau ; connectez l'imprimante directement au Wi-Fi principal.
+- **SmartScreen** : l'installateur n'est **pas signé**, Windows SmartScreen peut donc afficher un avertissement ; c'est normal pour un exécutable non signé.
+- MultiACE **ne modifie ni le firmware, ni l'écran d'origine, ni vos réglages**.
+- Merci à **decay71** pour son travail et son aide.
