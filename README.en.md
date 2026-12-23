@@ -84,7 +84,7 @@ The Windows installer offers uninstall, which removes MultiACE and restores the 
 
 ## Independent project
 
-An **independent, unofficial project**, not affiliated with Snapmaker or Anycubic. Thanks to **decay71** for their work and help.
+An **independent, unofficial project**, not affiliated with Snapmaker or Anycubic. Many thanks to **decay71** for their great MultiACE project. This project is completely independent: it has nothing to do with **decay71**'s project and is not part of their project.
 
 ## Help
 
@@ -102,4 +102,4 @@ A question or a problem? Open an [issue](https://github.com/fustvmax-png/multiac
 - **No Deco Wi-Fi repeater**: do not use a Wi-Fi repeater (such as Deco) between the printer and the network; connect the printer directly to the main Wi-Fi.
 - **SmartScreen**: the installer is **not signed**, so Windows SmartScreen may show a warning; this is normal for an unsigned executable.
 - MultiACE **does not modify the firmware, the original screen, or your settings**.
-- Thank you to **decay71** for their work and help.
+- Many thanks to **decay71** for their great MultiACE project. This project is completely independent: it has nothing to do with **decay71**'s project and is not part of their project.
