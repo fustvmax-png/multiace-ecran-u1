@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/hero-multiace-ecran-u1.png" alt="MultiACE on the Snapmaker U1 screen" width="100%">
+  <img src="docs/MultiACE-ecran-U1-README-hero-v2.0.3.png" alt="MultiACE on the Snapmaker U1 screen" width="100%">
 </p>
 
 <h1 align="center">MultiACE on the Snapmaker U1 screen</h1>
