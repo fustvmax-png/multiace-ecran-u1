@@ -1,5 +1,10 @@
+ 
+
+
+ 
+
 <p align="center">
-  <img src="docs/MultiACE-ecran-U1-README-hero-v2.0.3.png" alt="MultiACE on the Snapmaker U1 screen" width="100%">
+  <img src="https://github.com/user-attachments/assets/aab6e9a2-0410-48e7-9ffb-9b98f52d2d9c" alt="MultiACE on the Snapmaker U1 screen" width="100%">
 </p>
 
 <h1 align="center">MultiACE on the Snapmaker U1 screen</h1>
@@ -10,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="README.md">Français</a> | <strong>English</strong>
+  <a href="README.md">French</a> | <strong>English</strong>
 </p>
 
 <p align="center">
@@ -25,15 +30,15 @@
 >
 > MultiACE sits alongside the original Snapmaker screen: **it does not modify the firmware, the original screen or your settings.** A button takes you back to the Snapmaker screen at any time.
 
-## 🎬 Detailed video in French
+## 🎬 Detailed video in English
 
 Watch it directly below, no download needed:
 
-https://github.com/user-attachments/assets/1b68e4c8-96fb-43d4-af5a-3fcf991af23b
+https://github.com/user-attachments/assets/71140c8a-5bda-4884-a7a2-939f274a1348
 
 **Video preview:**
 
-![Video preview](https://github.com/user-attachments/assets/82b9c8fc-fa32-4b90-97c8-91ead2172de8)
+![Video preview](https://github.com/user-attachments/assets/aab6e9a2-0410-48e7-9ffb-9b98f52d2d9c)
 
 
 ## ✨ New v2.0.3 interface
@@ -48,7 +53,7 @@ Redesigned home screen with a photo of the ACE units and spools in their real co
 <tr>
 <td width="55%" valign="top">
 
-![MultiACE Windows installer](docs/installateur-windows.png)
+![MultiACE Windows installer](https://github.com/user-attachments/assets/aab6e9a2-0410-48e7-9ffb-9b98f52d2d9c)
 
 </td>
 <td valign="top">
@@ -64,7 +69,7 @@ Windows installer v2.0.3. The installer detects the printer on your network, che
 ### Normal version v2.0.3 (Latest) — ZIP
 
 - **[MultiACE-screen-U1-Windows-v2.0.3-EN.zip](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v2.0.3/MultiACE-screen-U1-Windows-v2.0.3-EN.zip)** — English version
-- **[MultiACE-ecran-U1-Windows-v2.0.3.zip](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v2.0.3/MultiACE-ecran-U1-Windows-v2.0.3.zip)** — version française
+- **[MultiACE-ecran-U1-Windows-v2.0.3.zip](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v2.0.3/MultiACE-ecran-U1-Windows-v2.0.3.zip)** — French version
 
 Previous versions: **v2.0.2 and [v1.43](https://github.com/fustvmax-png/multiace-ecran-u1/releases/tag/v1.43)** (kept).
 
