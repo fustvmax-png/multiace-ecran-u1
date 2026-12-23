@@ -48,7 +48,7 @@ Accueil refait avec la photo des ACE et des bobines aux vraies couleurs, 9 coule
 <tr>
 <td width="55%" valign="top">
 
-![Installateur Windows MultiACE](docs/installateur-windows.png)
+![Installateur Windows MultiACE](docs/MultiACE-Installer-graphique-apercu.png)
 
 </td>
 <td valign="top">
