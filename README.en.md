@@ -53,7 +53,7 @@ Redesigned home screen with a photo of the ACE units and spools in their real co
 <tr>
 <td width="55%" valign="top">
 
-![MultiACE Windows installer](https://github.com/user-attachments/assets/aab6e9a2-0410-48e7-9ffb-9b98f52d2d9c)
+![MultiACE Windows installer](docs/MultiACE-Installer-graphique-apercu.png)
 
 </td>
 <td valign="top">
