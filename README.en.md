@@ -93,3 +93,13 @@ A question or a problem? Open an [issue](https://github.com/fustvmax-png/multiac
 ---
 
 <p align="center">MultiACE U1 screen — v2.0.2 (Latest) · Previous v1.43 version kept</p>
+
+## Important warnings
+
+- **paxx12 firmware SSH: enable it before** running the MultiACE installer (before any install or update).
+- **Install while not printing**: never run the installation while a print is in progress.
+- **Yellow IP / debug mode: it is required, keep it.** The IP address shown in yellow and debug mode are required for MultiACE to work; leave them enabled. This **does not change anything about printing**.
+- **No Deco Wi-Fi repeater**: do not use a Wi-Fi repeater (such as Deco) between the printer and the network; connect the printer directly to the main Wi-Fi.
+- **SmartScreen**: the installer is **not signed**, so Windows SmartScreen may show a warning; this is normal for an unsigned executable.
+- MultiACE **does not modify the firmware, the original screen, or your settings**.
+- Thank you to **decay71** for their work and help.
