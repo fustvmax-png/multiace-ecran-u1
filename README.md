@@ -42,9 +42,9 @@ Accueil refait avec la photo des ACE et des bobines aux vraies couleurs, 9 coule
 </td>
 <td valign="top">
 
-**[⬇️ Télécharger l'installateur Windows (.exe) — lien direct](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v1.43/MultiACE-Installer.exe)**
+**[⬇️ Télécharger l'installateur Windows (.exe) — lien direct](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v2.0.2/MultiACE-Installer.exe)**
 
-La photo et le lien direct actuels de l'installateur Windows sont conservés en attendant le nouvel installateur. L'installateur détecte l'imprimante sur le réseau, vérifie l'installation existante et installe le canal Normal par-dessus, sans tout refaire. Double-cliquez le fichier téléchargé, puis suivez l'assistant en français.
+Installateur Windows v2.0.2. L'installateur détecte l'imprimante sur le réseau, vérifie l'installation existante et installe le canal Normal par-dessus, sans tout refaire. Double-cliquez le fichier téléchargé, puis suivez l'assistant en français.
 
 </td>
 </tr>
