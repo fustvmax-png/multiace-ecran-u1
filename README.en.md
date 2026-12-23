@@ -14,18 +14,18 @@
 </p>
 
 <p align="center">
-  <img alt="Version v2.0.2 Latest" src="https://img.shields.io/badge/version-v2.0.2%20Latest-10b981?style=for-the-badge">
+  <img alt="Version v2.0.3 Latest" src="https://img.shields.io/badge/version-v2.0.3%20Latest-10b981?style=for-the-badge">
   <img alt="1 to 4 ACE" src="https://img.shields.io/badge/ACE-1%20to%204-0f766e?style=for-the-badge">
   <img alt="9 languages" src="https://img.shields.io/badge/languages-9-334155?style=for-the-badge">
   <img alt="Unofficial project" src="https://img.shields.io/badge/project-unofficial-f59e0b?style=for-the-badge">
 </p>
 
 > [!IMPORTANT]
-> **New version v2.0.2 — Latest.** This is the normal version to install. The previous **v1.43 version is kept** in the [releases](https://github.com/fustvmax-png/multiace-ecran-u1/releases/tag/v1.43).
+> **New version v2.0.3 — Latest.** This is the normal version to install: English and 9 languages fixed. The previous **v2.0.2 and v1.43 versions are kept** in the [releases](https://github.com/fustvmax-png/multiace-ecran-u1/releases/tag/v1.43).
 >
 > MultiACE sits alongside the original Snapmaker screen: **it does not modify the firmware, the original screen or your settings.** A button takes you back to the Snapmaker screen at any time.
 
-## ✨ New v2.0.2 interface
+## ✨ New v2.0.3 interface
 
 Redesigned home screen with a photo of the ACE units and spools in their real colours, 9 theme colours, colour thumbnails for files, settings applied directly with no OK button, pre-print check indicators, and a direct return to the original screen — never a black screen.
 
@@ -42,20 +42,20 @@ Redesigned home screen with a photo of the ACE units and spools in their real co
 </td>
 <td valign="top">
 
-**[⬇️ Download the Windows installer (.exe) — direct link](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v2.0.2/MultiACE-Installer.exe)**
+**[⬇️ Download the Windows installer (.exe) — direct link](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v2.0.3/MultiACE-Installer.exe)**
 
-Windows installer v2.0.2. The installer detects the printer on your network, checks the existing installation and installs the Normal channel over it, without redoing everything. Double-click the downloaded file and follow the wizard.
+Windows installer v2.0.3. The installer detects the printer on your network, checks the existing installation and installs the Normal channel over it, without redoing everything. Double-click the downloaded file and follow the wizard.
 
 </td>
 </tr>
 </table>
 
-### Normal version v2.0.2 (Latest) — ZIP
+### Normal version v2.0.3 (Latest) — ZIP
 
-- **[MultiACE-screen-U1-Windows-v2.0.2-EN.zip](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v2.0.2/MultiACE-screen-U1-Windows-v2.0.2-EN.zip)** — English version
-- **[MultiACE-ecran-U1-Windows-v2.0.2.zip](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v2.0.2/MultiACE-ecran-U1-Windows-v2.0.2.zip)** — version française
+- **[MultiACE-screen-U1-Windows-v2.0.3-EN.zip](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v2.0.3/MultiACE-screen-U1-Windows-v2.0.3-EN.zip)** — English version
+- **[MultiACE-ecran-U1-Windows-v2.0.3.zip](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v2.0.3/MultiACE-ecran-U1-Windows-v2.0.3.zip)** — version française
 
-Previous version: **[v1.43](https://github.com/fustvmax-png/multiace-ecran-u1/releases/tag/v1.43)** (kept).
+Previous versions: **v2.0.2 and [v1.43](https://github.com/fustvmax-png/multiace-ecran-u1/releases/tag/v1.43)** (kept).
 
 ## What MultiACE does
 
@@ -63,16 +63,16 @@ Control up to **4 ACE Pro units (16 spools)** from the Snapmaker U1 touchscreen:
 
 ## Installation
 
-1. Download the Windows installer above (or the v2.0.2 ZIP) and run it from a PC on the same network as the printer.
+1. Download the Windows installer above (or the v2.0.3 ZIP) and run it from a PC on the same network as the printer.
 2. Let the installer detect the printer, or enter its IP address.
 3. Follow the wizard to the end, then restart the printer if asked.
 4. On the printer screen, tap the **MultiACE** button to open the new interface; the back button returns to the original Snapmaker screen.
 
 ## Updates
 
-- **Normal**: version **v2.0.2 (Latest)**, the normal version recommended for everyone.
+- **Normal**: version **v2.0.3 (Latest)**, the normal version recommended for everyone.
 - **Development**: test channel, for trials only; install it only if you are asked to.
-- **Previous v1.43 version**: kept in the releases if you need to go back.
+- **Previous v2.0.2 and v1.43 versions**: kept in the releases if you need to go back.
 
 ## 🟡 Debug: the IP address in yellow
 
@@ -88,11 +88,11 @@ An **independent, unofficial project**, not affiliated with Snapmaker or Anycubi
 
 ## Help
 
-A question or a problem? Open an [issue](https://github.com/fustvmax-png/multiace-ecran-u1/issues) with your version (v2.0.2), the number of ACE units and, for debug issues, the IP address shown in yellow.
+A question or a problem? Open an [issue](https://github.com/fustvmax-png/multiace-ecran-u1/issues) with your version (v2.0.3), the number of ACE units and, for debug issues, the IP address shown in yellow.
 
 ---
 
-<p align="center">MultiACE U1 screen — v2.0.2 (Latest) · Previous v1.43 version kept</p>
+<p align="center">MultiACE U1 screen — v2.0.3 (Latest) · Previous v2.0.2 and v1.43 versions kept</p>
 
 ## Important warnings
 
