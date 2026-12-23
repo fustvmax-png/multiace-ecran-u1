@@ -25,6 +25,17 @@
 >
 > MultiACE s'ajoute à côté de l'écran Snapmaker d'origine : **il ne modifie ni le firmware, ni l'écran d'origine, ni vos réglages.** Un bouton permet de revenir à l'écran Snapmaker à tout moment.
 
+## 🎬 Vidéo détaillée en français
+
+Regardez-la directement ci-dessous, sans téléchargement :
+
+https://github.com/user-attachments/assets/1b68e4c8-96fb-43d4-af5a-3fcf991af23b
+
+**Aperçu de la vidéo :**
+
+
+<img width="1280" height="720" alt="MultiACE-ecran-U1-video-detaillee-FR-apercu" src="https://github.com/user-attachments/assets/82b9c8fc-fa32-4b90-97c8-91ead2172de8" />
+
 ## ✨ Nouvelle interface v2.0.3
 
 Accueil refait avec la photo des ACE et des bobines aux vraies couleurs, 9 couleurs de thème, miniatures en couleur des fichiers, réglages appliqués directement sans bouton OK, pastilles de contrôle avant impression et retour direct à l'écran d'origine, jamais d'écran noir.
