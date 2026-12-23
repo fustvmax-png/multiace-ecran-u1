@@ -21,7 +21,7 @@
 </p>
 
 > [!IMPORTANT]
-> **Nouvelle version v2.0.3 — Latest.** C'est la version normale à installer. L'ancienne version **v1.43 est conservée** dans les [releases](https://github.com/fustvmax-png/multiace-ecran-u1/releases/tag/v1.43).
+> **Nouvelle version v2.0.3 — Latest.** C'est la version normale à installer : anglais et 9 langues corrigés. Les anciennes versions **v2.0.2 et v1.43 sont conservées** dans les [releases](https://github.com/fustvmax-png/multiace-ecran-u1/releases/tag/v1.43).
 >
 > MultiACE s'ajoute à côté de l'écran Snapmaker d'origine : **il ne modifie ni le firmware, ni l'écran d'origine, ni vos réglages.** Un bouton permet de revenir à l'écran Snapmaker à tout moment.
 
@@ -72,7 +72,7 @@ Pilotez jusqu'à **4 ACE Pro (16 bobines)** depuis l'écran tactile de la Snapma
 
 - **Normal** : version **v2.0.3 (Latest)**, la version normale recommandée pour tous.
 - **Développement** : canal de test, réservé aux essais ; ne l'installez que si on vous le demande.
-- **Ancienne version v1.43** : conservée dans les releases si vous devez y revenir.
+- **Anciennes versions v2.0.2 et v1.43** : conservées dans les releases si vous devez y revenir.
 
 ## 🟡 Debug : l'adresse IP en jaune
 
@@ -92,7 +92,7 @@ Une question ou un souci ? Ouvrez une [issue](https://github.com/fustvmax-png/mu
 
 ---
 
-<p align="center">MultiACE écran U1 — v2.0.3 (Latest) · Ancienne version v1.43 conservée</p>
+<p align="center">MultiACE écran U1 — v2.0.3 (Latest) · Anciennes versions v2.0.2 et v1.43 conservées</p>
 
 ## Avertissements importants
 
