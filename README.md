@@ -84,7 +84,7 @@ L'installateur Windows propose la désinstallation, qui retire MultiACE et resta
 
 ## Projet indépendant
 
-Projet **indépendant et non officiel**, sans lien avec Snapmaker ni Anycubic. Merci à **decay71** pour son travail et son aide.
+Projet **indépendant et non officiel**, sans lien avec Snapmaker ni Anycubic. Un grand merci à **decay71** pour son super projet MultiACE. Le présent projet est totalement indépendant : il n'a rien à voir avec le projet de **decay71** et ne fait pas partie de son projet.
 
 ## Aide
 
@@ -102,4 +102,4 @@ Une question ou un souci ? Ouvrez une [issue](https://github.com/fustvmax-png/mu
 - **Pas de répéteur Wi-Fi Deco** : n'utilisez pas de répéteur Wi-Fi (type Deco) entre l'imprimante et le réseau ; connectez l'imprimante directement au Wi-Fi principal.
 - **SmartScreen** : l'installateur n'est **pas signé**, Windows SmartScreen peut donc afficher un avertissement ; c'est normal pour un exécutable non signé.
 - MultiACE **ne modifie ni le firmware, ni l'écran d'origine, ni vos réglages**.
-- Merci à **decay71** pour son travail et son aide.
+- Un grand merci à **decay71** pour son super projet MultiACE. Le présent projet est totalement indépendant : il n'a rien à voir avec le projet de **decay71** et ne fait pas partie de son projet.
