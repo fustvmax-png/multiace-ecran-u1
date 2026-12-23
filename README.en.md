@@ -25,6 +25,17 @@
 >
 > MultiACE sits alongside the original Snapmaker screen: **it does not modify the firmware, the original screen or your settings.** A button takes you back to the Snapmaker screen at any time.
 
+## 🎬 Detailed video in French
+
+Watch it directly below, no download needed:
+
+https://github.com/user-attachments/assets/1b68e4c8-96fb-43d4-af5a-3fcf991af23b
+
+**Video preview:**
+
+![Video preview](https://github.com/user-attachments/assets/82b9c8fc-fa32-4b90-97c8-91ead2172de8)
+
+
 ## ✨ New v2.0.3 interface
 
 Redesigned home screen with a photo of the ACE units and spools in their real colours, 9 theme colours, colour thumbnails for files, settings applied directly with no OK button, pre-print check indicators, and a direct return to the original screen — never a black screen.
