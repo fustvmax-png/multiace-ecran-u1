@@ -55,7 +55,7 @@ Accueil refait avec la photo des ACE et des bobines aux vraies couleurs, 9 coule
 
 **[⬇️ Télécharger l'installateur Windows (.exe) — lien direct](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v2.0.3/MultiACE-Installer.exe)**
 
-Installateur Windows v2.0.3. L'installateur détecte l'imprimante sur le réseau, vérifie l'installation existante et installe le canal Normal par-dessus, sans tout refaire. Double-cliquez le fichier téléchargé, puis suivez l'assistant en français.
+Installateur Windows v2.0.3. Double-cliquez le fichier téléchargé, saisissez l'adresse IP de l'imprimante dans l'installateur (il ne la détecte pas automatiquement), puis suivez l'assistant en français : il installe le canal Normal par-dessus l'installation existante, sans tout refaire.
 
 </td>
 </tr>
@@ -75,7 +75,7 @@ Pilotez jusqu'à **4 ACE Pro (16 bobines)** depuis l'écran tactile de la Snapma
 ## Installation
 
 1. Téléchargez l'installateur Windows ci-dessus (ou le ZIP v2.0.3), puis lancez-le depuis un PC connecté au même réseau que l'imprimante.
-2. Laissez l'installateur détecter l'imprimante, ou saisissez son adresse IP.
+2. Saisissez l'adresse IP de l'imprimante dans l'installateur (pas de détection automatique).
 3. Suivez l'assistant jusqu'au bout, puis redémarrez l'imprimante si c'est demandé.
 4. Sur l'écran de l'imprimante, touchez le bouton **MultiACE** pour ouvrir la nouvelle interface ; le bouton de retour ramène à l'écran Snapmaker d'origine.
 
@@ -87,7 +87,7 @@ Pilotez jusqu'à **4 ACE Pro (16 bobines)** depuis l'écran tactile de la Snapma
 
 ## 🟡 Debug : l'adresse IP en jaune
 
-Si l'adresse IP s'affiche **en jaune** dans l'écran de debug, l'imprimante est joignable mais une vérification demande votre attention : notez l'adresse IP affichée en jaune, vérifiez que le PC et l'imprimante sont bien sur le même réseau, puis relancez la détection. Si le jaune persiste, communiquez l'adresse IP en jaune et une photo de l'écran de debug dans votre demande d'aide.
+Si l'adresse IP s'affiche **en jaune** dans l'écran de debug, l'imprimante est joignable mais une vérification demande votre attention : notez l'adresse IP affichée en jaune, vérifiez que le PC et l'imprimante sont bien sur le même réseau, puis réessayez en saisissant cette adresse IP dans l'installateur. Si le jaune persiste, communiquez l'adresse IP en jaune et une photo de l'écran de debug dans votre demande d'aide.
 
 ## Désinstallation
 

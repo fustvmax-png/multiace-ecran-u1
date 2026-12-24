@@ -60,7 +60,7 @@ Redesigned home screen with a photo of the ACE units and spools in their real co
 
 **[⬇️ Download the Windows installer (.exe) — direct link](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v2.0.3/MultiACE-Installer.exe)**
 
-Windows installer v2.0.3. The installer detects the printer on your network, checks the existing installation and installs the Normal channel over it, without redoing everything. Double-click the downloaded file and follow the wizard.
+Windows installer v2.0.3. Double-click the downloaded file, enter the printer's IP address in the installer (it does not detect the printer automatically), then follow the wizard: it installs the Normal channel over the existing installation, without redoing everything.
 
 </td>
 </tr>
@@ -80,7 +80,7 @@ Control up to **4 ACE Pro units (16 spools)** from the Snapmaker U1 touchscreen:
 ## Installation
 
 1. Download the Windows installer above (or the v2.0.3 ZIP) and run it from a PC on the same network as the printer.
-2. Let the installer detect the printer, or enter its IP address.
+2. Enter the printer's IP address in the installer (no automatic detection).
 3. Follow the wizard to the end, then restart the printer if asked.
 4. On the printer screen, tap the **MultiACE** button to open the new interface; the back button returns to the original Snapmaker screen.
 
@@ -92,7 +92,7 @@ Control up to **4 ACE Pro units (16 spools)** from the Snapmaker U1 touchscreen:
 
 ## 🟡 Debug: the IP address in yellow
 
-If the IP address is shown **in yellow** on the debug screen, the printer is reachable but a check needs your attention: note the IP address shown in yellow, make sure the PC and the printer are on the same network, then run detection again. If it stays yellow, include the yellow IP address and a photo of the debug screen in your help request.
+If the IP address is shown **in yellow** on the debug screen, the printer is reachable but a check needs your attention: note the IP address shown in yellow, make sure the PC and the printer are on the same network, then try again entering that IP address in the installer. If it stays yellow, include the yellow IP address and a photo of the debug screen in your help request.
 
 ## Uninstall
 
