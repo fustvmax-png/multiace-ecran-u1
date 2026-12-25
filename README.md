@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/MultiACE-ecran-U1-README-hero-v2.0.3.png" alt="MultiACE sur l'écran de la Snapmaker U1" width="100%">
+  <img src="docs/MultiACE-ecran-U1-README-hero-v2.0.4.png" alt="MultiACE sur l'écran de la Snapmaker U1" width="100%">
 </p>
 
 <h1 align="center">MultiACE sur l'écran de la Snapmaker U1</h1>
@@ -14,14 +14,14 @@
 </p>
 
 <p align="center">
-  <img alt="Version v2.0.3 Latest" src="https://img.shields.io/badge/version-v2.0.3%20Latest-10b981?style=for-the-badge">
+  <img alt="Version v2.0.4 Latest" src="https://img.shields.io/badge/version-v2.0.4%20Latest-10b981?style=for-the-badge">
   <img alt="1 à 4 ACE" src="https://img.shields.io/badge/ACE-1%20%C3%A0%204-0f766e?style=for-the-badge">
   <img alt="9 langues" src="https://img.shields.io/badge/langues-9-334155?style=for-the-badge">
   <img alt="Projet non officiel" src="https://img.shields.io/badge/projet-non%20officiel-f59e0b?style=for-the-badge">
 </p>
 
 > [!IMPORTANT]
-> **Nouvelle version v2.0.3 — Latest.** C'est la version normale à installer : anglais et 9 langues corrigés. Les anciennes versions **v2.0.2 et v1.43 sont conservées** dans les [releases](https://github.com/fustvmax-png/multiace-ecran-u1/releases/tag/v1.43).
+> **Nouvelle version v2.0.4 — Latest.** C'est la version normale à installer : historique des impressions avec relancer, préflight avec photo et comparaison des couleurs, purge réglable, notification de fin, miniatures aux couleurs du fichier, temps restant et heure de fin, entretien et coût d'impression, retour simple à l'écran d'origine et audit de fiabilité. Les anciennes versions **v2.0.3, v2.0.2 et v1.43 sont conservées** dans les [releases](https://github.com/fustvmax-png/multiace-ecran-u1/releases).
 >
 > MultiACE s'ajoute à côté de l'écran Snapmaker d'origine : **il ne modifie ni le firmware, ni l'écran d'origine, ni vos réglages.** Un bouton permet de revenir à l'écran Snapmaker à tout moment.
 
@@ -36,9 +36,9 @@ https://github.com/user-attachments/assets/1b68e4c8-96fb-43d4-af5a-3fcf991af23b
 
 <img width="1280" height="720" alt="MultiACE-ecran-U1-video-detaillee-FR-apercu" src="https://github.com/user-attachments/assets/82b9c8fc-fa32-4b90-97c8-91ead2172de8" />
 
-## ✨ Nouvelle interface v2.0.3
+## ✨ Interface v2.0.4
 
-Accueil refait avec la photo des ACE et des bobines aux vraies couleurs, 9 couleurs de thème, miniatures en couleur des fichiers, réglages appliqués directement sans bouton OK, pastilles de contrôle avant impression et retour direct à l'écran d'origine, jamais d'écran noir.
+Accueil avec la photo des ACE et des bobines aux vraies couleurs, 9 couleurs de thème, 9 langues, historique des impressions avec relancer, préflight avec photo du fichier, comparaison des couleurs et vignette repeinte aux bobines choisies, purge réglable, notification de fin d'impression, miniatures aux couleurs du fichier, temps restant et heure de fin, entretien des têtes, coût d'impression, débit réglable pendant l'impression sans message « bloqué », et retour simple et direct à l'écran d'origine.
 
 ## 📥 Télécharger
 
@@ -48,25 +48,25 @@ Accueil refait avec la photo des ACE et des bobines aux vraies couleurs, 9 coule
 <tr>
 <td width="55%" valign="top">
 
-![Installateur Windows MultiACE](docs/MultiACE-Installer-FR-v203.png)
+![Installateur Windows MultiACE](docs/MultiACE-Installer-FR-v204.png)
 
 </td>
 <td valign="top">
 
-**[⬇️ Télécharger l'installateur Windows (.exe) — lien direct](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v2.0.3/MultiACE-Installer.exe)**
+**[⬇️ Télécharger l'installateur Windows (.exe) — lien direct](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v2.0.4/MultiACE-Installer.exe)**
 
-Installateur Windows v2.0.3. Double-cliquez le fichier téléchargé, saisissez l'adresse IP de l'imprimante dans l'installateur (il ne la détecte pas automatiquement), puis suivez l'assistant en français : il installe le canal Normal par-dessus l'installation existante, sans tout refaire.
+Installateur Windows v2.0.4. Double-cliquez le fichier téléchargé, saisissez l'adresse IP de l'imprimante dans l'installateur (il ne la détecte pas automatiquement), puis suivez l'assistant en français : il installe le canal Normal par-dessus l'installation existante, sans tout refaire.
 
 </td>
 </tr>
 </table>
 
-### Version normale v2.0.3 (Latest) — ZIP
+### Version normale v2.0.4 (Latest) — ZIP
 
-- **[MultiACE-ecran-U1-Windows-v2.0.3.zip](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v2.0.3/MultiACE-ecran-U1-Windows-v2.0.3.zip)** — version française
-- **[MultiACE-screen-U1-Windows-v2.0.3-EN.zip](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v2.0.3/MultiACE-screen-U1-Windows-v2.0.3-EN.zip)** — English version
+- **[MultiACE-ecran-U1-Windows-v2.0.4.zip](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v2.0.4/MultiACE-ecran-U1-Windows-v2.0.4.zip)** — version française
+- **[MultiACE-screen-U1-Windows-v2.0.4-EN.zip](https://github.com/fustvmax-png/multiace-ecran-u1/releases/download/v2.0.4/MultiACE-screen-U1-Windows-v2.0.4-EN.zip)** — English version
 
-Ancienne version : **[v1.43](https://github.com/fustvmax-png/multiace-ecran-u1/releases/tag/v1.43)** (conservée).
+Anciennes versions conservées : **[v2.0.3](https://github.com/fustvmax-png/multiace-ecran-u1/releases/tag/v2.0.3)**, **v2.0.2** et **[v1.43](https://github.com/fustvmax-png/multiace-ecran-u1/releases/tag/v1.43)**.
 
 ## Ce que fait MultiACE
 
@@ -74,16 +74,16 @@ Pilotez jusqu'à **4 ACE Pro (16 bobines)** depuis l'écran tactile de la Snapma
 
 ## Installation
 
-1. Téléchargez l'installateur Windows ci-dessus (ou le ZIP v2.0.3), puis lancez-le depuis un PC connecté au même réseau que l'imprimante.
+1. Téléchargez l'installateur Windows ci-dessus (ou le ZIP v2.0.4), puis lancez-le depuis un PC connecté au même réseau que l'imprimante.
 2. Saisissez l'adresse IP de l'imprimante dans l'installateur (pas de détection automatique).
 3. Suivez l'assistant jusqu'au bout, puis redémarrez l'imprimante si c'est demandé.
 4. Sur l'écran de l'imprimante, touchez le bouton **MultiACE** pour ouvrir la nouvelle interface ; le bouton de retour ramène à l'écran Snapmaker d'origine.
 
 ## Mises à jour
 
-- **Normal** : version **v2.0.3 (Latest)**, la version normale recommandée pour tous.
+- **Normal** : version **v2.0.4 (Latest)**, la version normale recommandée pour tous.
 - **Développement** : canal de test, réservé aux essais ; ne l'installez que si on vous le demande.
-- **Anciennes versions v2.0.2 et v1.43** : conservées dans les releases si vous devez y revenir.
+- **Anciennes versions v2.0.3, v2.0.2 et v1.43** : conservées dans les releases si vous devez y revenir.
 
 ## 🟡 Debug : l'adresse IP en jaune
 
@@ -99,11 +99,11 @@ Projet **indépendant et non officiel**, sans lien avec Snapmaker ni Anycubic. U
 
 ## Aide
 
-Une question ou un souci ? Ouvrez une [issue](https://github.com/fustvmax-png/multiace-ecran-u1/issues) en indiquant votre version (v2.0.3), le nombre d'ACE et, en cas de debug, l'adresse IP affichée en jaune.
+Une question ou un souci ? Ouvrez une [issue](https://github.com/fustvmax-png/multiace-ecran-u1/issues) en indiquant votre version (v2.0.4), le nombre d'ACE et, en cas de debug, l'adresse IP affichée en jaune.
 
 ---
 
-<p align="center">MultiACE écran U1 — v2.0.3 (Latest) · Anciennes versions v2.0.2 et v1.43 conservées</p>
+<p align="center">MultiACE écran U1 — v2.0.4 (Latest) · Anciennes versions v2.0.3, v2.0.2 et v1.43 conservées</p>
 
 ## Avertissements importants
 
